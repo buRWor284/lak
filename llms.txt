@@ -20,10 +20,10 @@ Site owner: Lubna Ali Khan. Focus areas: onsite SEO, content editing, content st
 
 ## Case Studies
 
-- [Looking Beyond Content Volume](https://www.lubnaalikhan.com/case-studies/looking-beyond-content-volume): A technical SEO investigation of a large finance content site.
-- [Mapping 700 Financial Terms Against an Existing Content Library](https://www.lubnaalikhan.com/case-studies/mapping-financial-terms-against-a-content-library): Financial terminology research, taxonomy development, and sitemap comparison.
-- [Researching the Fintech Company Landscape](https://www.lubnaalikhan.com/case-studies/researching-the-fintech-company-landscape): Company intelligence, market mapping, and commercial research.
-- [Reviewing Website Experiences and User Journeys](https://www.lubnaalikhan.com/case-studies/reviewing-website-experiences-and-user-journeys): Website reviews covering navigation, calls to action, forms, and account interactions.
+- [1,000+ Pages Not Indexed: What a 500-URL Crawl Found](https://www.lubnaalikhan.com/case-studies/technical-seo-crawl-indexing-audit): A technical SEO investigation of a large finance content site.
+- [700 Financial Terms, 489 Unmatched: Mapping a Glossary Against a Content Library](https://www.lubnaalikhan.com/case-studies/financial-glossary-content-gap-mapping): Financial terminology research, taxonomy development, and sitemap comparison.
+- [60 New Companies, Zero Duplicates: Checking a Fintech List Against 1,067 Past Names](https://www.lubnaalikhan.com/case-studies/fintech-company-research-duplicate-checks): Company intelligence, market mapping, and commercial research.
+- [The Button That Didn't Respond: Reviewing User Journeys on Two Websites](https://www.lubnaalikhan.com/case-studies/website-ux-user-journey-review): Website reviews covering navigation, calls to action, forms, and account interactions.
 
 ## Tools
 

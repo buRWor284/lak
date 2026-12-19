@@ -13,6 +13,26 @@
       "source": "/tools/schema-checker",
       "destination": "/schema-health-checker",
       "permanent": true
+    },
+    {
+      "source": "/case-studies/looking-beyond-content-volume",
+      "destination": "/case-studies/technical-seo-crawl-indexing-audit",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/mapping-financial-terms-against-a-content-library",
+      "destination": "/case-studies/financial-glossary-content-gap-mapping",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/researching-the-fintech-company-landscape",
+      "destination": "/case-studies/fintech-company-research-duplicate-checks",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/reviewing-website-experiences-and-user-journeys",
+      "destination": "/case-studies/website-ux-user-journey-review",
+      "permanent": true
     }
   ],
   "rewrites": [

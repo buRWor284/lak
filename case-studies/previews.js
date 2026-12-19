@@ -22,30 +22,30 @@
   var CASE_STUDIES = [
     {
       num: "01",
-      slug: "looking-beyond-content-volume",
+      slug: "technical-seo-crawl-indexing-audit",
       tag: "Technical SEO",
-      title: "Looking Beyond Content Volume",
+      title: "1,000+ Pages Not Indexed: What a 500-URL Crawl Found",
       hook: "A technical SEO investigation of a large finance content site."
     },
     {
       num: "02",
-      slug: "mapping-financial-terms-against-a-content-library",
+      slug: "financial-glossary-content-gap-mapping",
       tag: "Content research",
-      title: "Mapping 700 Financial Terms Against an Existing Content Library",
+      title: "700 Financial Terms, 489 Unmatched: Mapping a Glossary Against a Content Library",
       hook: "Financial terminology research, taxonomy development, and sitemap comparison."
     },
     {
       num: "03",
-      slug: "researching-the-fintech-company-landscape",
+      slug: "fintech-company-research-duplicate-checks",
       tag: "Market research",
-      title: "Researching the Fintech Company Landscape",
+      title: "60 New Companies, Zero Duplicates: Checking a Fintech List Against 1,067 Past Names",
       hook: "Company intelligence, market mapping, and commercial research."
     },
     {
       num: "04",
-      slug: "reviewing-website-experiences-and-user-journeys",
+      slug: "website-ux-user-journey-review",
       tag: "UX review",
-      title: "Reviewing Website Experiences and User Journeys",
+      title: "The Button That Didn't Respond: Reviewing User Journeys on Two Websites",
       hook: "Website reviews covering navigation, calls to action, forms, and account interactions."
     }
   ];
