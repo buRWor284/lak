@@ -3,18 +3,46 @@
   "buildCommand": null,
   "outputDirectory": null,
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/tools/verityflow/schema-checker",
+      "destination": "/schema-health-checker",
+      "permanent": true
+    },
+    {
+      "source": "/tools/schema-checker",
+      "destination": "/schema-health-checker",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/tools/verityflow", "destination": "https://verityflow.vercel.app/tools/verityflow" },
-    { "source": "/tools/verityflow/:path*", "destination": "https://verityflow.vercel.app/tools/verityflow/:path*" }
+    {
+      "source": "/tools/verityflow",
+      "destination": "https://verityflow.vercel.app/tools/verityflow"
+    },
+    {
+      "source": "/tools/verityflow/:path*",
+      "destination": "https://verityflow.vercel.app/tools/verityflow/:path*"
+    }
   ],
   "headers": [
     {
       "source": "/infographics/(.*)-embed",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
     },
     {
       "source": "/infographics/(.*)-embed.html",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
     }
   ]
 }

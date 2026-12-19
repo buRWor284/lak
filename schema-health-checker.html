@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Schema Health Checker | Free JSON-LD Structured Data Validator</title>
+<meta name="description" content="Free schema health checker. Paste a URL or raw JSON-LD to check structured data for errors, missing fields and Google rich result eligibility. No signup." />
+<link rel="canonical" href="https://www.lubnaalikhan.com/schema-health-checker" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Lubna Ali Khan" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.lubnaalikhan.com/schema-health-checker" />
+<meta property="og:title" content="Schema Health Checker | Free JSON-LD Structured Data Validator" />
+<meta property="og:description" content="Free schema health checker. Paste a URL or raw JSON-LD to check structured data for errors, missing fields and Google rich result eligibility. No signup." />
+<meta property="og:image" content="https://www.lubnaalikhan.com/lubna-avatar.jpg" />
+<meta property="og:site_name" content="Lubna Ali Khan" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Schema Health Checker | Free JSON-LD Structured Data Validator" />
+<meta name="twitter:description" content="Free schema health checker. Paste a URL or raw JSON-LD to check structured data for errors, missing fields and Google rich result eligibility. No signup." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Schema Health Checker",
+      "url": "https://www.lubnaalikhan.com/schema-health-checker",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "description": "Free schema health checker. Paste a URL or raw JSON-LD to check structured data for errors, missing fields and Google rich result eligibility. No signup.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Person",
+        "name": "Lubna Ali Khan",
+        "url": "https://www.lubnaalikhan.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.lubnaalikhan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://www.lubnaalikhan.com/tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Schema Health Checker",
+          "item": "https://www.lubnaalikhan.com/schema-health-checker"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #F8F6F3;
+    --surface: #FFFFFF;
+    --heading: #4A5F7A;
+    --heading-dark: #3d5068;
+    --body: #3F4A57;
+    --secondary: #505A66;
+    --quote: #66788A;
+    --border: #D5D2CE;
+    --accent-box: #DDD0CB;
+    --code-bg: #2b3440;
+    --code-fg: #e6e9ee;
+    --ok: #3f7a5a;
+    --warn: #9a6a2c;
+    --warn-bg: #f6edda;
+    --error: #a3503f;
+    --error-bg: #f6e3df;
+    --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Raleway', sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --max: 1340px;
+    --gutter: clamp(1.25rem, 4vw, 3rem);
+    --radius: 10px;
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--body);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+
+  /* ── Site nav (matches home page) ── */
+  nav {
+    border-bottom: 1px solid var(--border);
+    padding: 1.25rem 0;
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 100;
+  }
+  nav .inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .nav-logo {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--heading);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] { color: var(--heading); }
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .nav-toggle-line {
+    display: block;
+    width: 22px;
+    height: 1.5px;
+    background: var(--heading);
+    transition: transform 0.22s ease, opacity 0.22s ease;
+  }
+  nav.nav-open .nav-toggle-line:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  nav.nav-open .nav-toggle-line:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  nav.nav-open .nav-toggle-line:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+  @media (max-width: 720px) {
+    .nav-toggle { display: flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      flex-direction: column;
+      padding: 0.25rem var(--gutter) 1rem;
+      gap: 0;
+      z-index: 99;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links li { border-bottom: 1px solid var(--border); }
+    .nav-links li:last-child { border-bottom: none; }
+    .nav-links a { display: block; padding: 0.9rem 0; font-size: 0.8rem; }
+    /* Thumb-friendly controls on mobile */
+    .btn { padding: 0.8rem 1.1rem; min-height: 44px; }
+    .tab { padding: 0.75rem 0.95rem; }
+    header.page-head { padding: 2.25rem 0 1rem; }
+  }
+
+  /* ── Footer links (matches home page) ── */
+  .footer-links { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+  .footer-links a {
+    font-size: 0.78rem; font-weight: 500; letter-spacing: 0.08em;
+    color: var(--secondary); text-decoration: none; transition: color 0.2s;
+  }
+  .footer-links a:hover,
+  .footer-links a[aria-current="page"] { color: var(--heading); }
+
+  /* ── Header / intro ── */
+  header.page-head { padding: 3.5rem 0 1.5rem; }
+  .eyebrow {
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--quote); margin-bottom: 1rem;
+  }
+  h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 300; color: var(--heading); line-height: 1.1;
+    letter-spacing: -0.01em; margin-bottom: 1.25rem;
+  }
+  h1 em { font-style: italic; }
+  .lead { font-size: 1.08rem; color: var(--secondary); max-width: 720px; line-height: 1.8; }
+  .privacy-line {
+    margin-top: 1.25rem; font-size: 0.85rem; color: var(--quote);
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .privacy-line::before { content: "🔒"; font-size: 0.95rem; }
+
+  /* ── Tabs ── */
+  .tabs {
+    display: flex; flex-wrap: wrap; gap: 0.4rem;
+    border-bottom: 1px solid var(--border);
+    margin: 2.5rem 0 1.75rem;
+  }
+  .tab {
+    font-family: var(--font-body); font-size: 0.82rem; font-weight: 600;
+    letter-spacing: 0.04em; color: var(--secondary);
+    background: none; border: none; cursor: pointer;
+    padding: 0.7rem 1.05rem; border-radius: var(--radius) var(--radius) 0 0;
+    border-bottom: 2px solid transparent; transition: all 0.18s;
+  }
+  .tab:hover { color: var(--heading); }
+  .tab[aria-selected="true"] {
+    color: var(--heading); border-bottom-color: var(--heading);
+    background: var(--surface);
+  }
+  .tab:focus-visible { outline: 2px solid var(--heading); outline-offset: 2px; }
+
+  /* ── Layout: form left, output right ── */
+  .workspace { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; align-items: start; }
+  @media (max-width: 900px) {
+    .workspace { grid-template-columns: 1fr; }
+    /* In one column the output sits below the form, so sticky just makes it
+       pin awkwardly while scrolling — let it flow normally instead. */
+    .output-panel { position: static; }
+  }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.6rem;
+  }
+  .panel-title {
+    font-family: var(--font-heading); font-size: 1.6rem; font-weight: 500;
+    color: var(--heading); margin-bottom: 0.35rem;
+  }
+  .helper {
+    font-size: 0.86rem; color: var(--quote); line-height: 1.6;
+    margin-bottom: 1.25rem; padding: 0.75rem 0.9rem;
+    background: var(--bg); border-radius: 8px; border: 1px solid var(--border);
+  }
+  .helper code { font-family: var(--mono); font-size: 0.82em; color: var(--heading); }
+
+  .include-row {
+    display: flex; align-items: center; gap: 0.55rem;
+    margin-bottom: 1.25rem; padding: 0.7rem 0.9rem;
+    background: var(--accent-box); border-radius: 8px;
+    font-size: 0.85rem; font-weight: 500; color: var(--body);
+  }
+  .include-row input { width: 17px; height: 17px; accent-color: var(--heading); cursor: pointer; }
+  .include-row label { cursor: pointer; }
+
+  /* ── Form fields ── */
+  .field { margin-bottom: 1.05rem; }
+  .field label {
+    display: block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.03em;
+    color: var(--secondary); margin-bottom: 0.35rem;
+  }
+  .req { color: var(--error); font-weight: 700; }
+  .field .hint { font-weight: 400; color: var(--quote); font-size: 0.74rem; letter-spacing: 0; }
+  input[type=text], input[type=url], input[type=email], input[type=tel],
+  input[type=date], input[type=number], select, textarea {
+    width: 100%; font-family: var(--font-body); font-size: 0.92rem; color: var(--body);
+    background: var(--bg); border: 1px solid var(--border); border-radius: 7px;
+    padding: 0.6rem 0.7rem; transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
+  input:focus, select:focus, textarea:focus {
+    outline: none; border-color: var(--heading);
+    box-shadow: 0 0 0 3px rgba(74,95,122,0.12);
+  }
+  input.invalid, textarea.invalid, select.invalid {
+    border-color: var(--error); background: var(--error-bg);
+  }
+  input.invalid:focus, textarea.invalid:focus { box-shadow: 0 0 0 3px rgba(163,80,63,0.15); }
+  .field-error { display: none; color: var(--error); font-size: 0.74rem; margin-top: 0.25rem; }
+  .field-error.show { display: block; }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  @media (max-width: 520px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  fieldset {
+    border: 1px dashed var(--border); border-radius: 8px;
+    padding: 0.9rem 0.95rem 0.4rem; margin-bottom: 1.05rem;
+  }
+  legend {
+    font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--quote); padding: 0 0.4rem;
+  }
+
+  /* ── Repeatable FAQ rows ── */
+  .repeat-row {
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 0.9rem; margin-bottom: 0.85rem; background: var(--bg); position: relative;
+  }
+  .repeat-row .row-num {
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--quote); margin-bottom: 0.5rem;
+  }
+  .remove-btn {
+    position: absolute; top: 0.6rem; right: 0.6rem;
+    background: none; border: 1px solid var(--border); color: var(--error);
+    border-radius: 6px; width: 26px; height: 26px; cursor: pointer; font-size: 1rem;
+    line-height: 1; transition: all 0.15s;
+  }
+  .remove-btn:hover { background: var(--error-bg); border-color: var(--error); }
+
+  /* ── Buttons ── */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+    font-family: var(--font-body); font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.05em; border-radius: 7px; padding: 0.65rem 1.1rem;
+    cursor: pointer; border: 1px solid transparent; transition: all 0.18s;
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--heading); color: #F8F6F3; }
+  .btn-primary:hover { background: var(--heading-dark); transform: translateY(-1px); }
+  .btn-outline { background: var(--surface); border-color: var(--border); color: var(--secondary); }
+  .btn-outline:hover { border-color: var(--heading); color: var(--heading); transform: translateY(-1px); }
+  .btn:focus-visible { outline: 2px solid var(--heading); outline-offset: 2px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+  .add-btn { margin-top: 0.25rem; }
+
+  /* ── Output panel ── */
+  .output-panel { position: sticky; top: 5rem; }
+  .output-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; gap: 0.75rem; flex-wrap: wrap; }
+  .status-badge {
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em;
+    padding: 0.25rem 0.6rem; border-radius: 20px;
+  }
+  .status-ok { background: #e3f0e9; color: var(--ok); }
+  .status-warn { background: var(--warn-bg); color: var(--warn); }
+
+  .warnings {
+    background: var(--warn-bg); border: 1px solid #e6d4ad; border-radius: 8px;
+    padding: 0.7rem 0.85rem; margin-bottom: 0.85rem; font-size: 0.82rem; color: var(--warn);
+  }
+  .warnings ul { margin: 0.3rem 0 0 1.1rem; }
+  .warnings li { margin-bottom: 0.15rem; }
+  .warnings.hidden { display: none; }
+
+  pre.code {
+    background: var(--code-bg); color: var(--code-fg); border-radius: 8px;
+    padding: 1rem; overflow-x: auto; font-family: var(--mono);
+    font-size: 0.8rem; line-height: 1.55; max-height: 540px; overflow-y: auto;
+    white-space: pre; tab-size: 2;
+  }
+  .tok-key { color: #9cdcfe; }
+  .tok-str { color: #c5e8b7; }
+  .tok-num { color: #d7ba7d; }
+  .tok-punc { color: #c0c5ce; }
+
+  /* ── SEO content / FAQ ── */
+  .content-section { padding: 3.5rem 0; border-top: 1px solid var(--border); margin-top: 3rem; }
+  .content-section h2 {
+    font-family: var(--font-heading); font-size: clamp(1.8rem, 4vw, 2.6rem);
+    font-weight: 400; color: var(--heading); margin-bottom: 1.25rem;
+  }
+  .content-section h3 {
+    font-family: var(--font-heading); font-size: 1.45rem; font-weight: 500;
+    color: var(--heading); margin: 1.75rem 0 0.5rem;
+  }
+  .content-section p { max-width: 780px; margin-bottom: 1rem; color: var(--body); }
+  .faq-list { max-width: 820px; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
+  .faq-item summary {
+    font-family: var(--font-heading); font-size: 1.25rem; font-weight: 500;
+    color: var(--heading); cursor: pointer; list-style: none; display: flex;
+    justify-content: space-between; align-items: center; gap: 1rem;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: "+"; font-size: 1.4rem; color: var(--quote); transition: transform 0.2s; }
+  .faq-item[open] summary::after { content: "−"; }
+  .faq-item p { margin-top: 0.7rem; color: var(--secondary); font-size: 0.96rem; }
+
+  /* ── Footer ── */
+  footer { padding: 2.5rem 0; border-top: 1px solid var(--border); margin-top: 1rem; }
+  .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .footer-cta {
+    font-family: var(--font-heading); font-size: 1.15rem; color: var(--heading);
+    text-decoration: none; font-weight: 500; transition: opacity 0.2s;
+  }
+  .footer-cta:hover { opacity: 0.7; }
+  .footer-copy { font-size: 0.8rem; color: var(--quote); }
+
+  /* ── Toast ── */
+  #toast {
+    position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%) translateY(120%);
+    background: var(--heading); color: #fff; padding: 0.7rem 1.3rem; border-radius: 8px;
+    font-size: 0.85rem; font-weight: 500; box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+    transition: transform 0.3s; z-index: 999;
+  }
+  #toast.show { transform: translateX(-50%) translateY(0); }
+
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+
+/* Insights dropdown */
+.nav-dd{position:relative;}
+.nav-dd-toggle{font-family:var(--font-body,'Raleway',sans-serif);font-size:0.78rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--secondary,#505A66);background:none;border:none;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:0.35rem;transition:color 0.2s;line-height:inherit;}
+.nav-dd-toggle:hover,.nav-dd:hover .nav-dd-toggle,.nav-dd-toggle.nav-dd-active{color:var(--heading,#4A5F7A);}
+.nav-dd-caret{font-size:0.7em;transition:transform 0.2s;}
+.nav-dd:hover .nav-dd-caret,.nav-dd-toggle[aria-expanded="true"] .nav-dd-caret{transform:rotate(180deg);}
+.nav-dd-menu{list-style:none;position:absolute;top:100%;left:0;min-width:190px;background:var(--surface,#FFFFFF);border:1px solid var(--border,#D5D2CE);border-radius:8px;box-shadow:0 14px 34px rgba(74,95,122,0.14);padding:0.35rem 0;margin:0.65rem 0 0;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity 0.18s ease,transform 0.18s ease,visibility 0.18s;z-index:200;}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu,.nav-dd-menu.open{opacity:1;visibility:visible;transform:translateY(0);}
+.nav-dd-menu li{border:none;margin:0;}
+.nav-dd-menu a{display:block;padding:0.6rem 1.2rem;font-family:var(--font-body,'Raleway',sans-serif);font-size:0.75rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--secondary,#505A66);white-space:nowrap;transition:color 0.15s,background 0.15s;}
+.nav-dd-menu a:hover{color:var(--heading,#4A5F7A);background:var(--bg,#F8F6F3);}
+@media (max-width:720px){
+  .nav-dd{width:100%;}
+  .nav-dd-toggle{width:100%;justify-content:space-between;padding:0.9rem 0;font-size:0.8rem;}
+  .nav-dd-menu{position:static;display:none;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;border-radius:0;margin:0;padding:0 0 0.5rem 0;min-width:0;background:none;}
+  .nav-dd-menu.open{display:block;}
+  .nav-dd-menu a{padding:0.7rem 0 0.7rem 1rem;opacity:0.9;}
+}
+
+  /* ── Schema Health Checker ── */
+  .type-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1.25rem; }
+  .type-chips span { font-family: var(--mono); font-size: 0.72rem; color: var(--quote); background: var(--surface); border: 1px solid var(--border); border-radius: 5px; padding: 0.15rem 0.5rem; }
+  .checker-input { max-width: 860px; margin-bottom: 1.5rem; }
+  .url-row { display: flex; gap: 0.6rem; }
+  .url-row input { flex: 1; }
+  .check-alert { max-width: 860px; background: var(--error-bg); border: 1px solid var(--error); color: var(--error); border-radius: 8px; padding: 0.8rem 1rem; font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .check-loading { max-width: 860px; color: var(--quote); font-size: 0.9rem; padding: 0.5rem 0 1.5rem; }
+  #checker-report { max-width: 860px; scroll-margin-top: 6rem; }
+  .report .src, .report-empty .src { font-family: var(--mono); font-size: 0.78rem; color: var(--quote); margin-bottom: 0.4rem; word-break: break-all; }
+  .report-empty p { color: var(--secondary); }
+  .pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0 1.4rem; }
+  .pills span { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; color: var(--heading); border: 1px solid var(--border); border-radius: 20px; padding: 0.2rem 0.65rem; }
+  .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: 8px; margin-bottom: 1.6rem; }
+  .stat { padding: 1rem 1.1rem; border-right: 1px solid var(--border); }
+  .stat:last-child { border-right: none; }
+  .stat-num { display: block; font-family: var(--font-heading); font-size: 2.6rem; font-weight: 300; line-height: 1; color: var(--heading); }
+  .stat-lbl { display: block; margin-top: 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--quote); }
+  .is-good { color: var(--ok) !important; }
+  .is-ok { color: var(--warn) !important; }
+  .is-bad { color: var(--error) !important; }
+  .is-muted { color: var(--quote) !important; }
+  .sub-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--quote); margin-bottom: 0.6rem; }
+  .rich-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.6rem; margin-bottom: 1.6rem; }
+  .rich-list li { display: flex; gap: 0.6rem; border: 1px solid var(--border); border-radius: 8px; padding: 0.7rem 0.85rem; background: var(--bg); }
+  .rich-list strong { display: block; font-size: 0.9rem; color: var(--heading); }
+  .rich-list div span { display: block; font-size: 0.8rem; }
+  .issue-block { border-top: 1px solid var(--border); padding: 0.85rem 0; }
+  .issue-block summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; font-family: var(--font-heading); font-size: 1.3rem; color: var(--heading); }
+  .issue-block summary::-webkit-details-marker { display: none; }
+  .issue-block summary::after { content: "+"; font-family: var(--font-body); font-size: 1.2rem; color: var(--quote); margin-left: 0.75rem; }
+  .issue-block[open] summary::after { content: "−"; }
+  .issue-block summary span:first-child { flex: 1; }
+  .count { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; border-radius: 20px; padding: 0.1rem 0.55rem; }
+  .count-err { background: var(--error-bg); color: var(--error); }
+  .count-warn { background: var(--warn-bg); color: var(--warn); }
+  .count-rec { background: var(--accent-box); color: var(--heading); }
+  .issue-list, .rec-list { list-style: none; margin-top: 0.7rem; }
+  .issue { display: grid; grid-template-columns: minmax(110px, auto) 1fr; gap: 0.8rem; padding: 0.55rem 0.7rem; border-left: 3px solid var(--border); margin-bottom: 0.4rem; background: var(--bg); font-size: 0.9rem; }
+  .issue-err { border-left-color: var(--error); }
+  .issue-warn { border-left-color: var(--warn); }
+  .issue code { font-family: var(--mono); font-size: 0.8rem; color: var(--heading); }
+  .rec-list li { padding: 0.35rem 0 0.35rem 1.2rem; position: relative; font-size: 0.92rem; color: var(--secondary); }
+  .rec-list li::before { content: "→"; position: absolute; left: 0; color: var(--quote); }
+  .json-view .btn-row { margin: 0.7rem 0; }
+  @media (max-width: 720px) {
+    .stat-grid { grid-template-columns: 1fr 1fr; }
+    .stat:nth-child(2) { border-right: none; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+    .url-row { flex-direction: column; }
+    .issue { grid-template-columns: 1fr; gap: 0.2rem; }
+  }
+
+</style>
+<style>@media (min-width:721px) and (max-width:1060px){.nav-links{gap:1rem!important}.nav-links a,.nav-dd-toggle{font-size:0.68rem!important;letter-spacing:0.05em!important}.nav-logo{font-size:1.05rem!important}}.nav-dd-right .nav-dd-menu{left:auto;right:0;}</style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a href="/" class="nav-logo">Lubna Ali Khan</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="nav-toggle-line"></span>
+      <span class="nav-toggle-line"></span>
+      <span class="nav-toggle-line"></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/" class="nav-close-link">Home</a></li>
+      <li><a href="/#about" class="nav-close-link">About</a></li>
+      <li><a href="/#services" class="nav-close-link">Services</a></li>
+      <li><a href="/#work" class="nav-close-link">Work</a></li>
+      <li><a href="/case-studies" class="nav-close-link">Case Studies</a></li>
+      <li class="nav-dd"><button type="button" class="nav-dd-toggle" aria-haspopup="true" aria-expanded="false">Insights<span class="nav-dd-caret" aria-hidden="true">&#9662;</span></button><ul class="nav-dd-menu"><li><a href="/infographics" class="nav-close-link">Infographics</a></li><li><a href="/essays" class="nav-close-link">Essays</a></li></ul></li>
+      <li class="nav-dd nav-dd-right"><button type="button" class="nav-dd-toggle nav-dd-active" aria-haspopup="true" aria-expanded="false">Tools<span class="nav-dd-caret" aria-hidden="true">&#9662;</span></button><ul class="nav-dd-menu"><li><a href="/tools/verityflow" class="nav-close-link">VerityFlow</a></li><li><a href="/schema-health-checker" class="nav-close-link">Schema Health Checker</a></li><li><a href="/schema-markup-generator" class="nav-close-link">Schema Markup Generator</a></li><li><a href="/tools" class="nav-close-link">All tools</a></li></ul></li>
+      <li><a href="/#contact" class="nav-close-link">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<main class="container">
+
+  <header class="page-head">
+    <p class="eyebrow">Free SEO Tool</p>
+    <h1>Schema Health <em>Checker</em></h1>
+    <p class="lead">
+      Paste a URL or raw JSON-LD to check your structured data for errors, missing fields,
+      and rich result eligibility.
+    </p>
+    <p class="privacy-line">Pasted JSON-LD is checked in your browser. For a URL, the page is fetched to read its schema.</p>
+    <div class="type-chips" aria-label="Supported schema types" id="typeChips"></div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Input type">
+    <button class="tab" role="tab" id="tab-url" aria-selected="true" aria-controls="panel-url" data-mode="url">URL</button>
+    <button class="tab" role="tab" id="tab-json" aria-selected="false" aria-controls="panel-json" data-mode="json">JSON-LD</button>
+  </div>
+
+  <div class="panel checker-input">
+    <section id="panel-url" role="tabpanel" aria-labelledby="tab-url">
+      <div class="field">
+        <label for="url-input">Page URL</label>
+        <div class="url-row">
+          <input type="url" id="url-input" placeholder="https://example.com/your-page" autocomplete="url" spellcheck="false" />
+          <button type="button" class="btn btn-primary" id="run-url">Check</button>
+        </div>
+      </div>
+      <p class="helper">The page must be publicly accessible. Private pages and localhost are not supported.</p>
+    </section>
+    <section id="panel-json" role="tabpanel" aria-labelledby="tab-json" hidden>
+      <div class="field">
+        <label for="json-input">Paste JSON-LD</label>
+        <textarea id="json-input" rows="9" spellcheck="false" placeholder='{"@context":"https://schema.org","@type":"Article","headline":"My Article", ...}'></textarea>
+      </div>
+      <div class="btn-row"><button type="button" class="btn btn-primary" id="run-json">Validate JSON-LD</button></div>
+    </section>
+  </div>
+
+  <div id="checker-error" class="check-alert" role="alert" hidden></div>
+  <div id="checker-loading" class="check-loading" role="status" aria-live="polite" hidden></div>
+  <div id="checker-report" aria-live="polite"></div>
+
+  <section class="content-section">
+    <h2>How the score works</h2>
+    <p>Each schema object is checked against the fields Google lists for its type. Required fields carry 70% of the score and recommended fields carry 30%. Errors are missing required fields or invalid values; warnings are recommended fields that are missing.</p>
+    <p>A type marked eligible for rich results only becomes eligible once its errors are fixed. Passing this check does not guarantee that Google will show a rich result.</p>
+    <p>Need to write the markup first? Use the <a href="/schema-markup-generator">Schema Markup Generator</a>.</p>
+  </section>
+
+  <div data-cs-previews data-pick="looking-beyond-content-volume,reviewing-website-experiences-and-user-journeys"></div>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 Lubna Ali Khan</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/#about">About</a>
+        <a href="/#services">Services</a>
+        <a href="/#work">Work</a>
+        <a href="/case-studies">Case Studies</a>
+        <a href="/infographics">Insights</a>
+        <a href="/tools" aria-current="page">Tools</a>
+        <a href="/#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<script>
+  /* Mobile nav toggle (matches home page) */
+  (function () {
+    var toggle = document.getElementById('navToggle');
+    var nav    = document.querySelector('nav');
+    var links  = document.getElementById('navLinks');
+    if (!toggle || !nav || !links) return;
+    toggle.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      nav.classList.toggle('nav-open', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.nav-close-link').forEach(function (a) {
+      a.addEventListener('click', function () {
+        links.classList.remove('open');
+        nav.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.contains(e.target)) {
+        links.classList.remove('open');
+        nav.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+</script>
+
+
+<script>
+"use strict";
+// ── TYPES ─────────────────────────────────────────────────────────────────
+function has(o, key) {
+    const v = o[key];
+    return v !== undefined && v !== null && v !== "";
+}
+function isValidISODate(s) {
+    if (!s)
+        return true;
+    return /^\d{4}-\d{2}-\d{2}(T[\d:.Z+\-]+)?$/.test(String(s));
+}
+const RULES = {
+    Article: {
+        richResultEligible: true,
+        richResultName: "Article rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: 'Missing @context. It should be "https://schema.org".' },
+            { field: "@type", check: (o) => !!o["@type"], msg: "Missing @type." },
+            { field: "headline", check: (o) => has(o, "headline"), msg: "headline is required for Article rich results." },
+            { field: "author", check: (o) => has(o, "author"), msg: "author is required. Use an object with @type Person and name." },
+            { field: "datePublished", check: (o) => has(o, "datePublished"), msg: "datePublished is required. Use ISO 8601 format (e.g. 2024-01-15)." },
+            { field: "publisher", check: (o) => has(o, "publisher"), msg: "publisher is required. Use an Organization with name and logo." },
+        ],
+        recommended: [
+            { field: "dateModified", check: (o) => has(o, "dateModified"), msg: "dateModified helps search engines assess content freshness." },
+            { field: "image", check: (o) => has(o, "image"), msg: "image is recommended. Provide a high-quality image (1200×628 px minimum)." },
+            { field: "description", check: (o) => has(o, "description"), msg: "description provides additional context for crawlers." },
+            { field: "url", check: (o) => has(o, "url"), msg: "url should match the canonical URL of the page." },
+            { field: "mainEntityOfPage", check: (o) => has(o, "mainEntityOfPage"), msg: "mainEntityOfPage links the schema to the page URL." },
+        ],
+        extraChecks: [
+            { check: (o) => !o.headline || String(o.headline).length <= 110, msg: "headline exceeds 110 characters. Google may truncate it.", severity: "warning", field: "headline" },
+            { check: (o) => !o.datePublished || isValidISODate(o.datePublished), msg: "datePublished does not appear to be a valid ISO 8601 date.", severity: "error", field: "datePublished" },
+            { check: (o) => !o.dateModified || isValidISODate(o.dateModified), msg: "dateModified does not appear to be a valid ISO 8601 date.", severity: "error", field: "dateModified" },
+            { check: (o) => !o["@context"] || String(o["@context"]).includes("schema.org"), msg: '@context should be "https://schema.org" or "http://schema.org".', severity: "error", field: "@context" },
+        ],
+    },
+    BlogPosting: { inherits: "Article", richResultEligible: true, richResultName: "Article rich result", required: [], recommended: [], extraChecks: [] },
+    NewsArticle: { inherits: "Article", richResultEligible: true, richResultName: "Article rich result", required: [], recommended: [], extraChecks: [] },
+    Organization: {
+        richResultEligible: true,
+        richResultName: "Knowledge panel",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: 'Missing @context. It should be "https://schema.org".' },
+            { field: "name", check: (o) => has(o, "name"), msg: "name is required for Organization." },
+            { field: "url", check: (o) => has(o, "url"), msg: "url is required. Should be the organisation homepage." },
+        ],
+        recommended: [
+            { field: "logo", check: (o) => has(o, "logo"), msg: "logo helps Google display your brand in search results." },
+            { field: "sameAs", check: (o) => has(o, "sameAs"), msg: "sameAs links to authoritative profiles (LinkedIn, Wikipedia, etc.)." },
+            { field: "contactPoint", check: (o) => has(o, "contactPoint"), msg: "contactPoint provides customer contact details." },
+            { field: "description", check: (o) => has(o, "description"), msg: "description adds context for Knowledge Panel generation." },
+        ],
+        extraChecks: [
+            { check: (o) => !o.sameAs || Array.isArray(o.sameAs), msg: "sameAs should be an array of URLs.", severity: "warning", field: "sameAs" },
+        ],
+    },
+    Person: {
+        richResultEligible: false,
+        richResultName: null,
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: 'Missing @context. It should be "https://schema.org".' },
+            { field: "name", check: (o) => has(o, "name"), msg: "name is required for Person schema." },
+        ],
+        recommended: [
+            { field: "url", check: (o) => has(o, "url"), msg: "url should point to the person's profile page." },
+            { field: "jobTitle", check: (o) => has(o, "jobTitle"), msg: "jobTitle adds context about the person's role." },
+            { field: "image", check: (o) => has(o, "image"), msg: "image helps with Knowledge Panel and E-E-A-T signals." },
+            { field: "sameAs", check: (o) => has(o, "sameAs"), msg: "sameAs links to social profiles and authoritative sources." },
+        ],
+        extraChecks: [],
+    },
+    LocalBusiness: {
+        richResultEligible: true,
+        richResultName: "Local business result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "name", check: (o) => has(o, "name"), msg: "name is required." },
+            { field: "address", check: (o) => has(o, "address"), msg: "address is required for local business rich results." },
+            { field: "telephone", check: (o) => has(o, "telephone"), msg: "telephone is required." },
+        ],
+        recommended: [
+            { field: "openingHours", check: (o) => has(o, "openingHours"), msg: "openingHours displays business hours in local results." },
+            { field: "geo", check: (o) => has(o, "geo"), msg: "geo (latitude/longitude) improves map accuracy." },
+            { field: "url", check: (o) => has(o, "url"), msg: "url should be the business website." },
+            { field: "image", check: (o) => has(o, "image"), msg: "image appears in local result cards." },
+            { field: "priceRange", check: (o) => has(o, "priceRange"), msg: 'priceRange (e.g. "$$") appears in local results.' },
+        ],
+        extraChecks: [
+            { check: (o) => !o.address || typeof o.address === "object", msg: "address should be a PostalAddress object, not a plain string.", severity: "warning", field: "address" },
+        ],
+    },
+    Product: {
+        richResultEligible: true,
+        richResultName: "Product rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "name", check: (o) => has(o, "name"), msg: "name is required for Product." },
+            { field: "offers", check: (o) => has(o, "offers"), msg: "offers is required. Must include price and priceCurrency." },
+        ],
+        recommended: [
+            { field: "image", check: (o) => has(o, "image"), msg: "image is strongly recommended for Product rich results." },
+            { field: "description", check: (o) => has(o, "description"), msg: "description helps with product indexing." },
+            { field: "brand", check: (o) => has(o, "brand"), msg: "brand (Organization or Brand object) is recommended." },
+            { field: "sku", check: (o) => has(o, "sku"), msg: "sku helps Google match your product in Shopping results." },
+            { field: "aggregateRating", check: (o) => has(o, "aggregateRating"), msg: "aggregateRating enables star ratings in product results." },
+        ],
+        extraChecks: [
+            {
+                check: (o) => {
+                    const offers = o.offers;
+                    return !offers || typeof offers !== "object" || "price" in offers || "priceSpecification" in offers;
+                },
+                msg: "offers must include a price field.",
+                severity: "error",
+                field: "offers.price",
+            },
+            {
+                check: (o) => {
+                    const offers = o.offers;
+                    return !offers || !("price" in (offers || {})) || has(offers, "priceCurrency");
+                },
+                msg: 'offers.priceCurrency (e.g. "USD") is required alongside price.',
+                severity: "error",
+                field: "offers.priceCurrency",
+            },
+        ],
+    },
+    FAQPage: {
+        richResultEligible: true,
+        richResultName: "FAQ rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "mainEntity", check: (o) => Array.isArray(o.mainEntity) && o.mainEntity.length > 0, msg: "mainEntity is required and must be a non-empty array of Question objects." },
+        ],
+        recommended: [],
+        extraChecks: [
+            {
+                check: (o) => !o.mainEntity || !Array.isArray(o.mainEntity) || o.mainEntity.every((q) => q["@type"] === "Question"),
+                msg: 'Each mainEntity item should have @type "Question".',
+                severity: "warning",
+                field: "mainEntity[].[at]type",
+            },
+            {
+                check: (o) => !o.mainEntity || !Array.isArray(o.mainEntity) || o.mainEntity.every((q) => q.name),
+                msg: "Each Question in mainEntity must have a name (the question text).",
+                severity: "error",
+                field: "mainEntity[].name",
+            },
+            {
+                check: (o) => {
+                    if (!o.mainEntity || !Array.isArray(o.mainEntity))
+                        return true;
+                    return o.mainEntity.every((q) => {
+                        const aa = q.acceptedAnswer;
+                        return aa && aa.text;
+                    });
+                },
+                msg: "Each Question must have an acceptedAnswer with a text property.",
+                severity: "error",
+                field: "mainEntity[].acceptedAnswer.text",
+            },
+            {
+                check: (o) => !o.mainEntity || !Array.isArray(o.mainEntity) || o.mainEntity.length <= 20,
+                msg: "Google shows at most 20 FAQ entries. Additional entries will be ignored.",
+                severity: "warning",
+                field: "mainEntity.length",
+            },
+        ],
+    },
+    HowTo: {
+        richResultEligible: true,
+        richResultName: "HowTo rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "name", check: (o) => has(o, "name"), msg: "name (the how-to title) is required." },
+            { field: "step", check: (o) => Array.isArray(o.step) && o.step.length > 0, msg: "step is required and must be a non-empty array of HowToStep objects." },
+        ],
+        recommended: [
+            { field: "image", check: (o) => has(o, "image"), msg: "image of the completed result is recommended." },
+            { field: "totalTime", check: (o) => has(o, "totalTime"), msg: "totalTime (ISO 8601 duration, e.g. PT30M) helps users understand the time required." },
+            { field: "estimatedCost", check: (o) => has(o, "estimatedCost"), msg: "estimatedCost can appear in HowTo rich results." },
+        ],
+        extraChecks: [
+            {
+                check: (o) => !o.step || !Array.isArray(o.step) || o.step.every((s) => s.text || s.name),
+                msg: "Each step should have either a text or name property.",
+                severity: "error",
+                field: "step[].text",
+            },
+        ],
+    },
+    BreadcrumbList: {
+        richResultEligible: true,
+        richResultName: "Breadcrumb trail",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "itemListElement", check: (o) => Array.isArray(o.itemListElement) && o.itemListElement.length > 0, msg: "itemListElement is required and must be a non-empty array." },
+        ],
+        recommended: [],
+        extraChecks: [
+            {
+                check: (o) => !o.itemListElement || !Array.isArray(o.itemListElement) || o.itemListElement.every((i) => i.position !== undefined),
+                msg: "Each ListItem in itemListElement must have a position (integer, starting at 1).",
+                severity: "error",
+                field: "itemListElement[].position",
+            },
+            {
+                check: (o) => !o.itemListElement || !Array.isArray(o.itemListElement) || o.itemListElement.every((i) => i.name || (i.item && i.item.name)),
+                msg: "Each ListItem must have a name.",
+                severity: "error",
+                field: "itemListElement[].name",
+            },
+            {
+                check: (o) => {
+                    if (!o.itemListElement || !Array.isArray(o.itemListElement))
+                        return true;
+                    const items = o.itemListElement;
+                    return items.slice(0, -1).every((i) => i.item);
+                },
+                msg: "All ListItems except the last should have an item property with a URL.",
+                severity: "warning",
+                field: "itemListElement[].item",
+            },
+        ],
+    },
+    Event: {
+        richResultEligible: true,
+        richResultName: "Event rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "name", check: (o) => has(o, "name"), msg: "name is required for Event." },
+            { field: "startDate", check: (o) => has(o, "startDate"), msg: "startDate is required. Use ISO 8601 format." },
+            { field: "location", check: (o) => has(o, "location"), msg: "location is required. Use a Place or VirtualLocation object." },
+        ],
+        recommended: [
+            { field: "endDate", check: (o) => has(o, "endDate"), msg: "endDate is recommended for accurate display." },
+            { field: "eventAttendanceMode", check: (o) => has(o, "eventAttendanceMode"), msg: "eventAttendanceMode (Online/Offline/Mixed) is required for virtual events." },
+            { field: "eventStatus", check: (o) => has(o, "eventStatus"), msg: "eventStatus (e.g. EventScheduled, EventCancelled) informs users of status." },
+            { field: "image", check: (o) => has(o, "image"), msg: "image improves event result appearance." },
+            { field: "offers", check: (o) => has(o, "offers"), msg: "offers enables ticket/price information in results." },
+        ],
+        extraChecks: [
+            { check: (o) => !o.startDate || isValidISODate(o.startDate), msg: "startDate does not appear to be a valid ISO 8601 date or datetime.", severity: "error", field: "startDate" },
+        ],
+    },
+    VideoObject: {
+        richResultEligible: true,
+        richResultName: "Video rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "name", check: (o) => has(o, "name"), msg: "name (video title) is required." },
+            { field: "description", check: (o) => has(o, "description"), msg: "description is required." },
+            { field: "thumbnailUrl", check: (o) => has(o, "thumbnailUrl"), msg: "thumbnailUrl is required. Minimum size 160×90 px, max 1920×1080 px." },
+            { field: "uploadDate", check: (o) => has(o, "uploadDate"), msg: "uploadDate is required. Use ISO 8601 format." },
+        ],
+        recommended: [
+            { field: "duration", check: (o) => has(o, "duration"), msg: "duration (ISO 8601 format, e.g. PT5M30S) appears in video results." },
+            { field: "contentUrl", check: (o) => has(o, "contentUrl") || has(o, "embedUrl"), msg: "contentUrl or embedUrl is required for Google to index the video." },
+            { field: "publisher", check: (o) => has(o, "publisher"), msg: "publisher (Organization) is recommended." },
+        ],
+        extraChecks: [
+            { check: (o) => !o.uploadDate || isValidISODate(o.uploadDate), msg: "uploadDate does not appear to be a valid ISO 8601 date.", severity: "error", field: "uploadDate" },
+            { check: (o) => has(o, "contentUrl") || has(o, "embedUrl"), msg: "Neither contentUrl nor embedUrl found. At least one is required for video indexing.", severity: "error", field: "contentUrl / embedUrl" },
+        ],
+    },
+    Review: {
+        richResultEligible: true,
+        richResultName: "Review snippet",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "reviewRating", check: (o) => has(o, "reviewRating"), msg: "reviewRating is required. Must include ratingValue." },
+            { field: "author", check: (o) => has(o, "author"), msg: "author is required for Review." },
+            { field: "itemReviewed", check: (o) => has(o, "itemReviewed"), msg: "itemReviewed specifies what is being reviewed." },
+        ],
+        recommended: [
+            { field: "reviewBody", check: (o) => has(o, "reviewBody"), msg: "reviewBody (the text of the review) is recommended." },
+            { field: "datePublished", check: (o) => has(o, "datePublished"), msg: "datePublished helps readers assess review recency." },
+        ],
+        extraChecks: [
+            {
+                check: (o) => {
+                    const rr = o.reviewRating;
+                    return !rr || rr.ratingValue !== undefined;
+                },
+                msg: "reviewRating must include ratingValue.",
+                severity: "error",
+                field: "reviewRating.ratingValue",
+            },
+        ],
+    },
+    AggregateRating: {
+        richResultEligible: true,
+        richResultName: "Star rating snippet",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "ratingValue", check: (o) => o.ratingValue !== undefined, msg: "ratingValue is required." },
+            { field: "ratingCount", check: (o) => o.ratingCount !== undefined || o.reviewCount !== undefined, msg: "ratingCount or reviewCount is required." },
+        ],
+        recommended: [
+            { field: "bestRating", check: (o) => o.bestRating !== undefined, msg: "bestRating (the maximum possible rating, e.g. 5) is recommended." },
+            { field: "worstRating", check: (o) => o.worstRating !== undefined, msg: "worstRating (minimum, e.g. 1) helps Google interpret the scale." },
+        ],
+        extraChecks: [
+            {
+                check: (o) => o.ratingValue === undefined || (Number(o.ratingValue) >= 1 && Number(o.ratingValue) <= 5),
+                msg: "ratingValue should be between 1 and 5 for standard star ratings.",
+                severity: "warning",
+                field: "ratingValue",
+            },
+        ],
+    },
+    Course: {
+        richResultEligible: true,
+        richResultName: "Course rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "name", check: (o) => has(o, "name"), msg: "name is required." },
+            { field: "description", check: (o) => has(o, "description"), msg: "description is required." },
+            { field: "provider", check: (o) => has(o, "provider"), msg: "provider (Organization with name and sameAs) is required." },
+        ],
+        recommended: [
+            { field: "url", check: (o) => has(o, "url"), msg: "url should link to the course landing page." },
+            { field: "hasCourseInstance", check: (o) => has(o, "hasCourseInstance"), msg: "hasCourseInstance with courseMode and instructor is recommended." },
+        ],
+        extraChecks: [
+            {
+                check: (o) => !o.provider || typeof o.provider === "object",
+                msg: "provider should be an Organization object, not a string.",
+                severity: "warning",
+                field: "provider",
+            },
+        ],
+    },
+    JobPosting: {
+        richResultEligible: true,
+        richResultName: "Job posting rich result",
+        required: [
+            { field: "@context", check: (o) => !!o["@context"], msg: "Missing @context." },
+            { field: "title", check: (o) => has(o, "title"), msg: "title (job title) is required." },
+            { field: "description", check: (o) => has(o, "description"), msg: "description is required and should include responsibilities and requirements." },
+            { field: "hiringOrganization", check: (o) => has(o, "hiringOrganization"), msg: "hiringOrganization (Organization with name and sameAs) is required." },
+            { field: "datePosted", check: (o) => has(o, "datePosted"), msg: "datePosted is required. Use ISO 8601 format." },
+            {
+                field: "jobLocation",
+                check: (o) => has(o, "jobLocation") || o.jobLocationType === "TELECOMMUTE",
+                msg: "jobLocation (Place with address) is required unless jobLocationType is TELECOMMUTE.",
+            },
+        ],
+        recommended: [
+            { field: "validThrough", check: (o) => has(o, "validThrough"), msg: "validThrough (expiry date) is recommended to indicate when the posting closes." },
+            { field: "baseSalary", check: (o) => has(o, "baseSalary"), msg: "baseSalary increases click-through rates on job listings." },
+            { field: "employmentType", check: (o) => has(o, "employmentType"), msg: "employmentType (FULL_TIME, PART_TIME, CONTRACTOR, etc.) helps job seekers filter." },
+        ],
+        extraChecks: [
+            { check: (o) => !o.datePosted || isValidISODate(o.datePosted), msg: "datePosted does not appear to be a valid ISO 8601 date.", severity: "error", field: "datePosted" },
+            {
+                check: (o) => !o.baseSalary || (typeof o.baseSalary === "object" && has(o.baseSalary, "currency")),
+                msg: "baseSalary should be a MonetaryAmount object with value and currency.",
+                severity: "warning",
+                field: "baseSalary",
+            },
+        ],
+    },
+};
+function resolveRules(type) {
+    const rule = RULES[type];
+    if (!rule)
+        return null;
+    if (rule.inherits) {
+        const parent = RULES[rule.inherits];
+        if (!parent)
+            return rule;
+        return Object.assign(Object.assign(Object.assign({}, parent), rule), { required: rule.required.length ? rule.required : parent.required, recommended: rule.recommended.length ? rule.recommended : parent.recommended, extraChecks: [...parent.extraChecks, ...rule.extraChecks] });
+    }
+    return rule;
+}
+// ── VALIDATION ENGINE ─────────────────────────────────────────────────────
+function validateSchemas(schemas) {
+    return schemas.map((raw) => {
+        const schema = (raw && typeof raw === "object" ? raw : {});
+        const rawType = schema["@type"];
+        const type = typeof rawType === "string"
+            ? rawType
+            : Array.isArray(rawType) && typeof rawType[0] === "string"
+                ? rawType[0]
+                : null;
+        const result = {
+            type,
+            schema,
+            errors: [],
+            warnings: [],
+            recommendations: [],
+            score: 0,
+            richResultEligible: false,
+            richResultName: null,
+        };
+        // global @context check
+        if (!schema["@context"]) {
+            result.errors.push({ field: "@context", msg: 'Missing @context. Must be "https://schema.org" for Google to process this schema.' });
+        }
+        else if (!String(schema["@context"]).includes("schema.org")) {
+            result.errors.push({ field: "@context", msg: `@context value "${schema["@context"]}" is not schema.org. Google may not process this schema.` });
+        }
+        if (!type) {
+            result.errors.push({ field: "@type", msg: "Missing @type. Schema cannot be validated without knowing the type." });
+            result.score = 0;
+            return result;
+        }
+        const rules = resolveRules(type);
+        if (!rules) {
+            result.warnings.push({ field: "@type", msg: `Schema type "${type}" is not in the supported set for this checker. Basic validation applied.` });
+            result.score = schema["@context"] ? 60 : 30;
+            return result;
+        }
+        result.richResultEligible = rules.richResultEligible;
+        result.richResultName = rules.richResultName;
+        let requiredPassed = 0;
+        for (const rule of rules.required) {
+            if (!rule.check(schema))
+                result.errors.push({ field: rule.field, msg: rule.msg });
+            else
+                requiredPassed++;
+        }
+        let recommendedPassed = 0;
+        for (const rule of rules.recommended) {
+            if (!rule.check(schema))
+                result.warnings.push({ field: rule.field, msg: rule.msg });
+            else
+                recommendedPassed++;
+        }
+        for (const check of rules.extraChecks) {
+            if (!check.check(schema)) {
+                if (check.severity === "error")
+                    result.errors.push({ field: check.field, msg: check.msg });
+                else
+                    result.warnings.push({ field: check.field, msg: check.msg });
+            }
+        }
+        // recommendations
+        if (result.errors.length === 0 && result.warnings.length === 0) {
+            result.recommendations.push(`${type} schema passes all checks. Great work.`);
+        }
+        if (result.errors.length > 0) {
+            result.recommendations.push(`Fix ${result.errors.length} error${result.errors.length > 1 ? "s" : ""} first. These prevent Google from generating rich results.`);
+        }
+        if (result.warnings.length > 0) {
+            result.recommendations.push(`Adding the ${result.warnings.length} recommended field${result.warnings.length > 1 ? "s" : ""} will improve rich result appearance and eligibility.`);
+        }
+        if (!schema.url && type !== "FAQPage" && type !== "BreadcrumbList") {
+            result.recommendations.push("Add a url property matching the canonical URL of this page.");
+        }
+        const totalRequired = rules.required.length;
+        const totalRecommended = rules.recommended.length;
+        const reqScore = totalRequired > 0 ? (requiredPassed / totalRequired) * 100 : 100;
+        const recScore = totalRecommended > 0 ? (recommendedPassed / totalRecommended) * 100 : 100;
+        result.score = Math.round(reqScore * 0.7 + recScore * 0.3);
+        return result;
+    });
+}
+// ── SUPPORTED TYPES ───────────────────────────────────────────────────────
+const SUPPORTED_TYPES = [
+    "Article", "BlogPosting", "NewsArticle", "Organization", "Person",
+    "LocalBusiness", "Product", "FAQPage", "HowTo", "BreadcrumbList",
+    "Review", "AggregateRating", "Event", "VideoObject", "Course", "JobPosting",
+];
+
+</script>
+<script>
+(function () {
+  var mode = "url";
+  var lastSchemas = [];
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  $("typeChips").innerHTML = SUPPORTED_TYPES.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("");
+
+  document.querySelectorAll(".tab[data-mode]").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      mode = tab.getAttribute("data-mode");
+      document.querySelectorAll(".tab[data-mode]").forEach(function (t) {
+        t.setAttribute("aria-selected", t === tab ? "true" : "false");
+      });
+      $("panel-url").hidden = mode !== "url";
+      $("panel-json").hidden = mode !== "json";
+      clearReport();
+    });
+  });
+
+  function clearReport() { $("checker-error").hidden = true; $("checker-report").innerHTML = ""; }
+  function showError(msg) { $("checker-error").textContent = msg; $("checker-error").hidden = false; }
+  function setLoading(msg) {
+    var el = $("checker-loading");
+    if (msg) { el.textContent = msg; el.hidden = false; } else { el.hidden = true; }
+    $("run-url").disabled = !!msg;
+  }
+
+  function runUrl() {
+    var raw = $("url-input").value.trim();
+    clearReport();
+    if (!raw) { showError("Enter a URL to check."); return; }
+    var href;
+    try { href = new URL(/^https?:/i.test(raw) ? raw : "https://" + raw).href; }
+    catch (e) { showError("That doesn't look like a valid URL. Make sure it starts with https://"); return; }
+    setLoading("Fetching page content…");
+    fetch("/tools/verityflow/api/schema-check?url=" + encodeURIComponent(href))
+      .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
+      .then(function (r) {
+        setLoading(null);
+        if (!r.ok || r.data.error) { showError(r.data.error || "Could not fetch the page. Check the URL and try again."); return; }
+        render(r.data.schemas || [], href);
+      })
+      .catch(function () { setLoading(null); showError("Network error. Check your connection and try again."); });
+  }
+
+  function runJson() {
+    var raw = $("json-input").value.trim();
+    clearReport();
+    if (!raw) { showError("Paste some JSON-LD to validate."); return; }
+    var parsed;
+    try { parsed = JSON.parse(raw); } catch (e) { showError("Invalid JSON: " + e.message); return; }
+    render(Array.isArray(parsed) ? parsed : [parsed], "");
+  }
+
+  $("run-url").addEventListener("click", runUrl);
+  $("url-input").addEventListener("keydown", function (e) { if (e.key === "Enter") runUrl(); });
+  $("run-json").addEventListener("click", runJson);
+
+  function scoreClass(s) { return s >= 80 ? "is-good" : s >= 55 ? "is-ok" : "is-bad"; }
+
+  function highlight(json) {
+    return esc(json).replace(/(&quot;(?:[^&]|&(?!quot;))*?&quot;)(\s*:)?|\b(true|false|null)\b|(-?\d+(?:\.\d+)?)/g,
+      function (m, str, colon, lit, num) {
+        if (str) return colon ? '<span class="tok-key">' + str + "</span>" + colon : '<span class="tok-str">' + str + "</span>";
+        if (lit) return '<span class="tok-num">' + lit + "</span>";
+        return '<span class="tok-num">' + num + "</span>";
+      });
+  }
+
+  function issueList(items, kind) {
+    return '<ul class="issue-list">' + items.map(function (it) {
+      return '<li class="issue issue-' + kind + '"><code>' + esc(it.field) + "</code><span>" + esc(it.msg) + "</span></li>";
+    }).join("") + "</ul>";
+  }
+
+  function block(title, count, kind, body, open) {
+    return '<details class="issue-block"' + (open ? " open" : "") + '><summary><span>' + esc(title) +
+      '</span><span class="count count-' + kind + '">' + count + "</span></summary>" + body + "</details>";
+  }
+
+  function render(schemas, sourceUrl) {
+    lastSchemas = schemas;
+    var out = $("checker-report");
+    if (!schemas.length) {
+      out.innerHTML = '<div class="panel report-empty"><h2 class="panel-title">No structured data found</h2>' +
+        "<p>This page has no JSON-LD schema markup. Adding schema can unlock rich results and improve click-through rates.</p>" +
+        (sourceUrl ? '<p class="src">' + esc(sourceUrl) + "</p>" : "") + "</div>";
+      return;
+    }
+    var results = validateSchemas(schemas);
+    var errs = 0, warns = 0, total = 0;
+    results.forEach(function (r) { errs += r.errors.length; warns += r.warnings.length; total += r.score; });
+    var avg = Math.round(total / results.length);
+
+    var h = '<div class="panel report">';
+    if (sourceUrl) h += '<p class="src">' + esc(sourceUrl) + "</p>";
+    h += '<h2 class="panel-title">' + (results.length === 1 ? esc((results[0].type || "Unknown") + " schema detected") : results.length + " schema objects detected") + "</h2>";
+    h += '<div class="pills">' + results.map(function (r) { return "<span>" + esc(r.type || "Unknown") + "</span>"; }).join("") + "</div>";
+
+    h += '<div class="stat-grid">' +
+      '<div class="stat"><span class="stat-num ' + scoreClass(avg) + '">' + avg + '</span><span class="stat-lbl">Health score</span></div>' +
+      '<div class="stat"><span class="stat-num ' + (errs ? "is-bad" : "is-good") + '">' + errs + '</span><span class="stat-lbl">Errors</span></div>' +
+      '<div class="stat"><span class="stat-num ' + (warns ? "is-ok" : "is-good") + '">' + warns + '</span><span class="stat-lbl">Warnings</span></div>' +
+      '<div class="stat"><span class="stat-num">' + results.length + '</span><span class="stat-lbl">Schema objects</span></div></div>';
+
+    h += '<p class="sub-label">Rich result eligibility</p><ul class="rich-list">';
+    results.forEach(function (r) {
+      if (!r.type) return;
+      var eligible = r.richResultEligible && r.errors.filter(function (e) { return e.field !== "@context"; }).length === 0;
+      var cls, sub, icon;
+      if (!r.richResultEligible) { cls = "is-muted"; icon = "○"; sub = "Not a rich result type"; }
+      else if (eligible) { cls = "is-good"; icon = "✓"; sub = r.richResultName || ""; }
+      else { cls = "is-bad"; icon = "✗"; sub = "Fix errors to unlock " + (r.richResultName || "rich result"); }
+      h += '<li><span class="' + cls + '" aria-hidden="true">' + icon + "</span><div><strong>" + esc(r.type) + '</strong><span class="' + cls + '">' + esc(sub) + "</span></div></li>";
+    });
+    h += "</ul>";
+
+    results.forEach(function (r, i) {
+      var prefix = results.length > 1 ? (r.type || "Object " + (i + 1)) + ": " : "";
+      if (r.errors.length) h += block(prefix + "Errors", r.errors.length, "err", issueList(r.errors, "err"), true);
+      if (r.warnings.length) h += block(prefix + "Warnings", r.warnings.length, "warn", issueList(r.warnings, "warn"), !r.errors.length);
+      if (r.recommendations.length) h += block(prefix + "Recommendations", r.recommendations.length, "rec",
+        '<ul class="rec-list">' + r.recommendations.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>",
+        !r.errors.length && !r.warnings.length);
+    });
+
+    var json = JSON.stringify(schemas.length === 1 ? schemas[0] : schemas, null, 2);
+    h += '<details class="issue-block json-view"><summary><span>JSON-LD viewer</span></summary>' +
+      '<div class="btn-row"><button type="button" class="btn btn-outline" id="copy-json">Copy JSON</button>' +
+      '<button type="button" class="btn btn-outline" id="dl-json">Download</button></div>' +
+      '<pre class="code">' + highlight(json) + "</pre></details>";
+    h += "</div>";
+    out.innerHTML = h;
+
+    $("copy-json").addEventListener("click", function () {
+      var b = this;
+      navigator.clipboard.writeText(json).then(function () { b.textContent = "Copied!"; setTimeout(function () { b.textContent = "Copy JSON"; }, 2000); });
+    });
+    $("dl-json").addEventListener("click", function () {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([json], { type: "application/json" }));
+      a.download = "schema.json"; a.click(); URL.revokeObjectURL(a.href);
+    });
+    out.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var toggles=document.querySelectorAll('.nav-dd-toggle');
+  toggles.forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      var dd=btn.closest('.nav-dd'); var menu=dd.querySelector('.nav-dd-menu');
+      var open=menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+    });
+  });
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('.nav-dd')){
+      document.querySelectorAll('.nav-dd-menu.open').forEach(function(m){m.classList.remove('open');});
+      document.querySelectorAll('.nav-dd-toggle[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');});
+    }
+  });
+})();
+</script>
+<script src="/case-studies/previews.js" defer></script>
+</body>
+</html>

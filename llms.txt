@@ -27,6 +27,7 @@ Site owner: Lubna Ali Khan. Focus areas: onsite SEO, content editing, content st
 
 ## Tools
 
+- [Schema Health Checker](https://www.lubnaalikhan.com/schema-health-checker): Checks a page URL or pasted JSON-LD for structured data errors, missing fields and rich result eligibility.
 - [Schema Markup Generator](https://www.lubnaalikhan.com/schema-markup-generator): Generates valid JSON-LD structured data for Organization, Article, FAQ, Review and LocalBusiness. Runs entirely in the browser.
 
 ## Infographics
