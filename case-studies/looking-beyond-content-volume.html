@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Looking Beyond Content Volume | Case Study | Lubna Ali Khan</title>
+<meta name="description" content="Case study: a technical SEO investigation of a large finance content site, covering crawl data, internal links, heading structure and indexing." />
+<link rel="canonical" href="https://www.lubnaalikhan.com/case-studies/looking-beyond-content-volume" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Lubna Ali Khan" />
+
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.lubnaalikhan.com/case-studies/looking-beyond-content-volume" />
+<meta property="og:title" content="Looking Beyond Content Volume | Case Study | Lubna Ali Khan" />
+<meta property="og:description" content="Case study: a technical SEO investigation of a large finance content site, covering crawl data, internal links, heading structure and indexing." />
+<meta property="og:site_name" content="Lubna Ali Khan" />
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Looking Beyond Content Volume",
+      "description": "Case study: a technical SEO investigation of a large finance content site, covering crawl data, internal links, heading structure and indexing.",
+      "url": "https://www.lubnaalikhan.com/case-studies/looking-beyond-content-volume",
+      "mainEntityOfPage": "https://www.lubnaalikhan.com/case-studies/looking-beyond-content-volume",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Lubna Ali Khan",
+        "url": "https://www.lubnaalikhan.com/"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Lubna Ali Khan",
+        "url": "https://www.lubnaalikhan.com/"
+      },
+      "keywords": "Technical SEO Research, Screaming Frog, Google Search Console, Crawl Analysis, Internal Linking, Website Structure, SEO Reporting"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.lubnaalikhan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://www.lubnaalikhan.com/case-studies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Looking Beyond Content Volume",
+          "item": "https://www.lubnaalikhan.com/case-studies/looking-beyond-content-volume"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #F8F6F3; --surface: #FFFFFF; --heading: #4A5F7A; --heading-dark: #3d5068;
+    --body: #3F4A57; --secondary: #505A66; --quote: #66788A; --border: #D5D2CE;
+    --accent-box: #DDD0CB; --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Raleway', sans-serif; --max: 1240px; --gutter: clamp(1.5rem, 5vw, 4rem); --radius: 10px;
+  }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--body); font-family: var(--font-body); font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased; min-height: 100vh; display: flex; flex-direction: column; }
+  a { color: var(--heading); }
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+
+  nav.site { border-bottom: 1px solid var(--border); padding: 1.25rem 0; position: sticky; top: 0; background: var(--bg); z-index: 100; }
+  nav.site .inner { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); display: flex; justify-content: space-between; align-items: center; }
+  .nav-logo { font-family: var(--font-heading); font-size: 1.2rem; font-weight: 500; color: var(--heading); text-decoration: none; letter-spacing: 0.02em; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { font-family: var(--font-body); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--secondary); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--heading); }
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; width: 44px; height: 44px; margin-right: -10px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+  .nav-toggle-line { display: block; width: 22px; height: 1.5px; background: var(--heading); transition: transform 0.22s ease, opacity 0.22s ease; }
+  nav.site.nav-open .nav-toggle-line:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  nav.site.nav-open .nav-toggle-line:nth-child(2) { opacity: 0; }
+  nav.site.nav-open .nav-toggle-line:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  main { flex: 1 0 auto; }
+  .crumbs { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--quote); padding-top: 2rem; }
+  .crumbs a { color: var(--quote); text-decoration: none; }
+  .crumbs a:hover { color: var(--heading); }
+  header.hero { padding: clamp(2rem, 6vw, 4.5rem) 0 2rem; max-width: 820px; }
+  .eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--quote); margin-bottom: 1rem; }
+  h1 { font-family: var(--font-heading); font-size: clamp(2.4rem, 6.5vw, 4.2rem); font-weight: 300; color: var(--heading); line-height: 1.06; margin-bottom: 1.1rem; }
+  .subtitle { font-family: var(--font-heading); font-style: italic; font-size: clamp(1.25rem, 2.6vw, 1.55rem); color: var(--secondary); line-height: 1.45; max-width: 46ch; }
+  header.hero p.lede { font-size: 1.1rem; color: var(--secondary); line-height: 1.8; max-width: 56ch; }
+
+  /* At a glance: boxed figures */
+  .glance { max-width: 900px; margin: 0.5rem 0 3rem; }
+  .glance-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--quote); margin-bottom: 0.8rem; }
+  .glance-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); background: var(--surface); }
+  .glance-cell { padding: 1.3rem 1.2rem 1.2rem; border-right: 1px solid var(--border); }
+  .glance-cell:last-child { border-right: none; }
+  .glance-num { display: block; font-family: var(--font-heading); font-size: clamp(2.2rem, 4.5vw, 3rem); font-weight: 400; color: var(--heading); line-height: 1; margin-bottom: 0.5rem; }
+  .glance-txt { display: block; font-size: 0.8rem; color: var(--secondary); line-height: 1.4; }
+  .areas { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .areas span { border: 1px solid var(--border); background: var(--surface); padding: 0.45rem 0.9rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--heading); }
+
+  /* Article */
+  article.cs { max-width: 720px; padding-bottom: 3rem; }
+  article.cs h2 { font-family: var(--font-heading); font-weight: 400; font-size: clamp(1.7rem, 3.6vw, 2.2rem); color: var(--heading); line-height: 1.15; margin: 3rem 0 1rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+  article.cs h3 { font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--heading); margin: 2rem 0 0.6rem; }
+  article.cs p { margin-bottom: 1.05rem; font-size: 1.04rem; }
+  article.cs strong { color: var(--heading-dark); font-weight: 600; background: linear-gradient(transparent 62%, rgba(221,208,203,0.7) 62%); }
+  article.cs ul, article.cs ol { margin: 0 0 1.2rem 1.3rem; }
+  article.cs li { margin-bottom: 0.45rem; font-size: 1.02rem; }
+  article.cs ol.recs { list-style: none; margin-left: 0; counter-reset: rec; border-top: 1px solid var(--border); }
+  article.cs ol.recs li { counter-increment: rec; position: relative; padding: 0.75rem 0 0.75rem 2.8rem; margin: 0; border-bottom: 1px solid var(--border); }
+  article.cs ol.recs li::before { content: counter(rec, decimal-leading-zero); position: absolute; left: 0; top: 0.7rem; font-family: var(--font-heading); font-size: 1.35rem; color: var(--quote); line-height: 1.3; }
+  article.cs ol.recs li strong, article.cs ul.tiers li strong { background: none; }
+  article.cs ul.tiers { list-style: none; margin-left: 0; }
+  article.cs ul.tiers li { padding: 0.8rem 1rem; border-left: 3px solid var(--heading); background: var(--surface); margin-bottom: 0.6rem; }
+  .note { border: 1px solid var(--border); background: var(--accent-box); padding: 1.3rem 1.5rem 0.4rem; margin: 1.6rem 0 1.8rem; }
+  .note-label { font-size: 0.7rem !important; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--heading); margin-bottom: 0.6rem !important; }
+  .note strong { background: none !important; }
+  blockquote.pull { font-family: var(--font-heading); font-style: italic; font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.35; color: var(--heading); border-left: 2px solid var(--heading); padding: 0.3rem 0 0.3rem 1.4rem; margin: 1.6rem 0 1.8rem; }
+  table.data { width: 100%; border-collapse: collapse; margin: 0.4rem 0 1.4rem; background: var(--surface); border: 1px solid var(--border); font-size: 0.95rem; }
+  table.data th { text-align: left; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--quote); padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); }
+  table.data td { padding: 0.7rem 1rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  table.data .num { text-align: right; font-family: var(--font-heading); font-size: 1.3rem; color: var(--heading); white-space: nowrap; }
+  table.data th.num { font-family: var(--font-body); font-size: 0.7rem; color: var(--quote); }
+  table.data tr.total td { font-weight: 600; color: var(--heading-dark); border-bottom: none; }
+
+  .skills { margin-top: 2.5rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+  .skills-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--quote); margin-bottom: 0.7rem; }
+  .skills ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0 !important; }
+  .skills li { border: 1px solid var(--border); padding: 0.3rem 0.75rem; font-size: 0.78rem !important; color: var(--secondary); margin: 0 !important; background: var(--surface); }
+  .byline { margin-top: 1.6rem; font-family: var(--font-heading); font-size: 1.25rem; color: var(--heading); }
+
+  .cs-nav { max-width: 720px; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1rem 0 4rem; }
+  .cs-nav a { display: block; text-decoration: none; border: 1px solid var(--border); padding: 1rem 1.2rem; background: var(--surface); transition: border-color 0.2s; }
+  .cs-nav a:hover { border-color: var(--heading); }
+  .cs-nav .dir { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--quote); margin-bottom: 0.3rem; }
+  .cs-nav .t { font-family: var(--font-heading); font-size: 1.2rem; color: var(--heading); line-height: 1.2; }
+  .cs-nav .next { text-align: right; grid-column: 2; }
+
+  /* Index cards */
+  .cs-list { padding: 1rem 0 4rem; display: grid; gap: 1.4rem; max-width: 900px; }
+  .cs-card { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.2rem; text-decoration: none; border: 1px solid var(--border); background: var(--surface); padding: clamp(1.5rem, 4vw, 2.2rem); transition: border-color 0.2s; }
+  .cs-card:hover { border-color: var(--heading); }
+  .cs-card .n { font-family: var(--font-heading); font-size: 3.2rem; font-weight: 300; color: var(--quote); line-height: 1; }
+  .cs-card h2 { font-family: var(--font-heading); font-weight: 400; font-size: clamp(1.6rem, 3.8vw, 2.2rem); color: var(--heading); line-height: 1.12; margin-bottom: 0.5rem; }
+  .cs-card p { color: var(--secondary); margin-bottom: 0.9rem; }
+  .cs-card .more { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--heading); }
+
+  footer { padding: 2.5rem 0; border-top: 1px solid var(--border); margin-top: auto; }
+  .footer-inner { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .footer-copy { font-size: 0.8rem; color: var(--quote); }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+  .footer-links a { font-size: 0.78rem; letter-spacing: 0.06em; color: var(--secondary); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--heading); }
+
+  @media (max-width: 720px) {
+    .nav-toggle { display: flex; }
+    .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--border); flex-direction: column; padding: 0.25rem var(--gutter) 1rem; gap: 0; z-index: 99; }
+    .nav-links.open { display: flex; }
+    .nav-links li { border-bottom: 1px solid var(--border); }
+    .nav-links li:last-child { border-bottom: none; }
+    .nav-links a { display: block; padding: 0.9rem 0; }
+    .glance-grid { grid-template-columns: 1fr 1fr; }
+    .glance-cell:nth-child(2) { border-right: none; }
+    .glance-cell:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+    .cs-nav { grid-template-columns: 1fr; }
+    .cs-nav .next { grid-column: 1; }
+    .cs-card { grid-template-columns: 1fr; gap: 0.4rem; }
+  }
+
+/* Insights dropdown */
+.nav-dd{position:relative;}
+.nav-dd-toggle{font-family:var(--font-body,'Raleway',sans-serif);font-size:0.78rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--secondary,#505A66);background:none;border:none;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:0.35rem;transition:color 0.2s;line-height:inherit;}
+.nav-dd-toggle:hover,.nav-dd:hover .nav-dd-toggle,.nav-dd-toggle.nav-dd-active{color:var(--heading,#4A5F7A);}
+.nav-dd-caret{font-size:0.7em;transition:transform 0.2s;}
+.nav-dd:hover .nav-dd-caret,.nav-dd-toggle[aria-expanded="true"] .nav-dd-caret{transform:rotate(180deg);}
+.nav-dd-menu{list-style:none;position:absolute;top:100%;left:0;min-width:190px;background:var(--surface,#FFFFFF);border:1px solid var(--border,#D5D2CE);border-radius:8px;box-shadow:0 14px 34px rgba(74,95,122,0.14);padding:0.35rem 0;margin:0.65rem 0 0;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity 0.18s ease,transform 0.18s ease,visibility 0.18s;z-index:200;}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu,.nav-dd-menu.open{opacity:1;visibility:visible;transform:translateY(0);}
+.nav-dd-menu li{border:none;margin:0;}
+.nav-dd-menu a{display:block;padding:0.6rem 1.2rem;font-family:var(--font-body,'Raleway',sans-serif);font-size:0.75rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--secondary,#505A66);white-space:nowrap;transition:color 0.15s,background 0.15s;}
+.nav-dd-menu a:hover{color:var(--heading,#4A5F7A);background:var(--bg,#F8F6F3);}
+@media (max-width:720px){
+  .nav-dd{width:100%;}
+  .nav-dd-toggle{width:100%;justify-content:space-between;padding:0.9rem 0;font-size:0.8rem;}
+  .nav-dd-menu{position:static;display:none;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;border-radius:0;margin:0;padding:0 0 0.5rem 0;min-width:0;background:none;}
+  .nav-dd-menu.open{display:block;}
+  .nav-dd-menu a{padding:0.7rem 0 0.7rem 1rem;opacity:0.9;}
+}
+</style>
+<style>@media (min-width:721px) and (max-width:1060px){.nav-links{gap:1rem!important}.nav-links a,.nav-dd-toggle{font-size:0.68rem!important;letter-spacing:0.05em!important}.nav-logo{font-size:1.05rem!important}}</style>
+</head>
+<body>
+
+<nav class="site">
+  <div class="inner">
+    <a href="/" class="nav-logo">Lubna Ali Khan</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/" class="nav-close-link">Home</a></li>
+      <li><a href="/#about" class="nav-close-link">About</a></li>
+      <li><a href="/#services" class="nav-close-link">Services</a></li>
+      <li><a href="/#work" class="nav-close-link">Work</a></li>
+      <li><a href="/case-studies" class="nav-close-link" aria-current="page">Case Studies</a></li>
+      <li class="nav-dd"><button type="button" class="nav-dd-toggle" aria-haspopup="true" aria-expanded="false">Insights<span class="nav-dd-caret" aria-hidden="true">&#9662;</span></button><ul class="nav-dd-menu"><li><a href="/infographics" class="nav-close-link">Infographics</a></li><li><a href="/essays" class="nav-close-link">Essays</a></li></ul></li>
+      <li><a href="/tools" class="nav-close-link">Tools</a></li>
+      <li><a href="/#contact" class="nav-close-link">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="container">
+  <p class="crumbs"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/case-studies">Case Studies</a> &nbsp;/&nbsp; 01</p>
+  <header class="hero">
+    <p class="eyebrow">Case Study 01</p>
+    <h1>Looking Beyond Content Volume</h1>
+    <p class="subtitle">A technical SEO investigation of a large finance content site.</p>
+  </header>
+  <section class="glance" aria-label="At a glance"><p class="glance-label">At a glance</p><div class="glance-grid"><div class="glance-cell"><span class="glance-num">500</span><span class="glance-txt">URLs crawled</span></div><div class="glance-cell"><span class="glance-num">~400</span><span class="glance-txt">pages with empty anchor text</span></div><div class="glance-cell"><span class="glance-num">400+</span><span class="glance-txt">pages with multiple H2s</span></div><div class="glance-cell"><span class="glance-num">~20</span><span class="glance-txt">broken internal URLs</span></div></div></section>
+  <article class="cs">
+<h2>Where I started</h2>
+<p>While reviewing a large finance content site, I noticed that Google Search Console reported <strong>more than a thousand pages</strong> as &ldquo;Crawled - currently not indexed.&rdquo;</p>
+<p>The website already had a substantial content library, so I wanted to understand what might be happening beyond the articles themselves. I decided to examine its <strong>technical structure, internal links, and heading patterns</strong> before recommending further content production.</p>
+
+<h2>The crawl</h2>
+<p>I used Screaming Frog to crawl <strong>500 URLs</strong>. The free version limited the crawl to that number, against a reported website inventory of more than a thousand URLs. That gave me coverage of <strong>less than half the site</strong>, so I treated the results as a sample and did not present them as a complete technical audit.</p>
+<p>I focused on five areas: broken internal URLs, missing anchor text, heading structure, security headers, and pages with fewer than 200 words. I also reviewed the available Search Console indexing data to understand the wider picture.</p>
+
+<h2>What I found</h2>
+<h3>Internal links</h3>
+<p>The crawl identified <strong>around 400 pages</strong> containing internal links with missing or empty anchor text.</p>
+<p>This stood out because internal links should give readers and search engines some indication of where a link leads. With so many pages showing the same issue, I suspected that <strong>shared website components could be contributing to the pattern</strong>.</p>
+<p>I recommended checking navigation, sidebars, footers, category links, and related-article sections to identify where these empty links were coming from.</p>
+
+<h3>Heading structure</h3>
+<p>I found <strong>more than 400 pages with multiple H2 headings</strong> and <strong>about 400 pages with duplicate H2 headings</strong>.</p>
+<p>The repetition raised questions about how headings were being generated across the website. Some could have been part of shared templates or reusable components, so I recommended reviewing those structures before making widespread changes to individual articles.</p>
+
+<h3>Broken internal URLs</h3>
+<p>There were <strong>around 20 URLs returning 4xx errors</strong>, about 4% of the crawl sample.</p>
+<p>I recommended reviewing the pages linking to these URLs and deciding whether the destinations needed to be restored, redirected, or removed from internal links.</p>
+
+<h3>Security headers</h3>
+<p>The audit flagged <strong>about 95% of the crawled pages</strong> as missing the security headers included in the checks.</p>
+<p>I recorded this as a technical issue for the development team to review, since resolving configuration-level problems would require their involvement.</p>
+
+<h3>Content length</h3>
+<p>Under 20 pages contained fewer than 200 words.</p>
+<p>That suggested that <strong>low word count alone was unlikely to explain the wider indexing situation</strong>, and supported looking more closely at the website&rsquo;s technical and structural condition.</p>
+
+<h2>Looking at Search Console</h2>
+<p>Search Console showed more than a thousand pages with the status &ldquo;Crawled - currently not indexed.&rdquo; I considered this alongside the crawl findings because it helped establish the scale of the indexing concern.</p>
+<div class="note"><p class="note-label">A note on the data</p>
+<p>The figures came from separate datasets, however. The 500-URL crawl did not establish why Google had chosen not to index particular pages, and the reported inventory and indexing figures should not be treated as a page-by-page comparison. I used the data to identify areas that needed further review.</p></div>
+
+<h2>What I recommended</h2>
+<p>The findings gave me a practical set of priorities:</p>
+<ol class="recs">
+<li><strong>Review broken URLs</strong> and correct the affected internal links.</li>
+<li><strong>Improve anchor text</strong> so links describe their destinations.</li>
+<li><strong>Check shared templates</strong> and page components for repeated heading patterns.</li>
+<li><strong>Refer the missing security headers</strong> for development review.</li>
+<li><strong>Review existing articles</strong> for structure, clarity, and differentiation before expanding the content library.</li>
+<li><strong>Extend the crawl</strong> to the remaining URLs and continue monitoring Search Console.</li>
+</ol>
+<p>I documented these recommendations in my technical SEO and indexing reports. <strong>They were proposed follow-up actions, and the fixes had not been completed.</strong></p>
+
+<h2>What I learned</h2>
+<p>This investigation changed the way I looked at large content libraries. A website can have a substantial amount of useful information and still have structural issues that deserve attention.</p>
+<p>I found it particularly important to look for patterns across pages.</p>
+<blockquote class="pull">When hundreds of URLs show similar issues, the source may sit in a shared component or template, and that possibility should be considered before making individual page changes.</blockquote>
+<p>It also reinforced something I now apply in technical SEO work: <strong>crawl data is useful for identifying problems, but interpreting those findings requires context and careful judgement.</strong></p>
+    <div class="skills"><p class="skills-label">Skills</p><ul><li>Technical SEO Research</li><li>Screaming Frog</li><li>Google Search Console</li><li>Crawl Analysis</li><li>Internal Linking</li><li>Website Structure</li><li>SEO Reporting</li></ul></div>
+    <p class="byline">Lubna Ali Khan</p>
+  </article>
+  <nav class="cs-nav" aria-label="More case studies"><a class="next" href="/case-studies/mapping-financial-terms-against-a-content-library"><span class="dir">Case Study 02 &rarr;</span><span class="t">Mapping 700 Financial Terms Against an Existing Content Library</span></a></nav>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p class="footer-copy">&copy; 2026 Lubna Ali Khan</p>
+    <div class="footer-links">
+      <a href="/">Home</a><a href="/#about">About</a><a href="/#services">Services</a>
+      <a href="/case-studies">Case Studies</a><a href="/infographics">Insights</a><a href="/essays">Essays</a><a href="/tools">Tools</a><a href="/#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var toggle = document.getElementById('navToggle'); var nav = document.querySelector('nav.site'); var links = document.getElementById('navLinks');
+    if (!toggle || !nav || !links) return;
+    toggle.addEventListener('click', function () { var open = links.classList.toggle('open'); nav.classList.toggle('nav-open', open); toggle.setAttribute('aria-expanded', open); });
+    document.querySelectorAll('.nav-close-link').forEach(function (a) { a.addEventListener('click', function () { links.classList.remove('open'); nav.classList.remove('nav-open'); toggle.setAttribute('aria-expanded', 'false'); }); });
+  })();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.nav-dd-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      var menu=btn.closest('.nav-dd').querySelector('.nav-dd-menu');
+      var open=menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+    });
+  });
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('.nav-dd')){
+      document.querySelectorAll('.nav-dd-menu.open').forEach(function(m){m.classList.remove('open');});
+      document.querySelectorAll('.nav-dd-toggle[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');});
+    }
+  });
+})();
+</script>
+</body>
+</html>
