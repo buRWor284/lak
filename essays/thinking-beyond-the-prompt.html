@@ -34,6 +34,7 @@
   "mainEntityOfPage": "https://www.lubnaalikhan.com/essays/thinking-beyond-the-prompt",
   "keywords": ["Critical Thinking", "AI Prompting", "Content Marketing", "SEO", "AEO", "GEO", "Generative Engine Optimisation", "Answer Engine Optimisation"],
   "articleSection": "Critical Thinking and AI, Part II",
+  "position": 2,
   "isPartOf": {
     "@type": "CreativeWorkSeries",
     "name": "Critical Thinking & AI",
@@ -151,6 +152,19 @@
   .interactive-cta h2 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(1.4rem, 3vw, 1.9rem); color: var(--heading); line-height: 1.15; margin-bottom: 0.5rem; }
   .interactive-cta p { font-size: 0.95rem; color: var(--body); max-width: 46ch; }
   .interactive-cta.outline { background: transparent; border: 1px solid var(--border); }
+  /* Series navigation (all five parts) */
+  .series-nav { max-width: 780px; margin: 2.5rem 0; border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.4rem, 4vw, 2.2rem); background: var(--surface); }
+  .series-nav .sn-eyebrow { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--heading-dark); margin-bottom: 0.4rem; }
+  .series-nav h2 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(1.35rem, 3vw, 1.75rem); color: var(--heading); line-height: 1.2; margin: 0 0 1rem; }
+  .series-nav ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; }
+  .series-nav li { border-top: 1px solid var(--border); }
+  .series-nav li:first-child { border-top: none; }
+  .series-nav a, .series-nav .sn-here { display: flex; align-items: baseline; gap: 1rem; padding: 0.75rem 0; text-decoration: none; }
+  .series-nav .sn-num { flex: 0 0 4.2rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--quote); }
+  .series-nav .sn-title { font-family: var(--font-heading); font-size: 1.2rem; color: var(--heading); line-height: 1.3; }
+  .series-nav a:hover .sn-title { text-decoration: underline; text-underline-offset: 3px; }
+  .series-nav .sn-here .sn-title { color: var(--body); }
+  .series-nav .sn-tag { margin-left: auto; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--heading-dark); background: var(--accent-box); border-radius: 999px; padding: 0.2rem 0.6rem; white-space: nowrap; }
   .btn { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-body); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.85rem 1.6rem; border-radius: 999px; text-decoration: none; cursor: pointer; border: 1px solid var(--heading); transition: transform 0.2s, background 0.2s, color 0.2s, box-shadow 0.2s; white-space: nowrap; }
   .btn-primary { background: var(--heading); color: #fff; }
   .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(74,95,122,0.18); }
@@ -278,7 +292,7 @@
     <div class="tag-row"><span class="tag-pill">AI Prompting</span><span class="tag-pill">Content Strategy</span><span class="tag-pill">SEO</span><span class="tag-pill">AEO</span><span class="tag-pill">GEO</span></div>
     <h1>Thinking Beyond the Prompt</h1>
     <p class="subtitle">From philosophy to practice: how critical thinking shapes prompting, content, SEO, AEO and GEO</p>
-    <div class="byline"><span>By Lubna Ali Khan</span><span class="dot">&middot;</span><span>11 min read</span><span class="dot">&middot;</span><span>Part II of III</span></div>
+    <div class="byline"><span>By Lubna Ali Khan</span><span class="dot">&middot;</span><span>11 min read</span><span class="dot">&middot;</span><span>Part II of V</span></div>
   </header>
 
   <!-- ============================================================
@@ -404,25 +418,28 @@
     <p>The order matters. It always will.</p>
   </article>
 
-  <!-- Part I CTA (end of article) -->
+  <!-- Next part CTA (end of article) -->
   <aside class="interactive-cta">
     <div class="ic-text">
-      <div class="ic-eyebrow">Part I of this series</div>
-      <h2>Some Questions Need Answers From Within</h2>
-      <p>Why critical thinking matters in the age of artificial intelligence: on curiosity, reflection, and the questions only you can answer. There is an interactive companion too.</p>
-    </div>
-    <a class="btn btn-primary" href="/essays/some-questions-need-answers-from-within">Read Part I <span class="arrow">&rarr;</span></a>
-  </aside>
-
-  <!-- Part III CTA (end of article) -->
-  <aside class="interactive-cta">
-    <div class="ic-text">
-      <div class="ic-eyebrow">Part III of this series</div>
+      <div class="ic-eyebrow">Next in this series &middot; Part III</div>
       <h2>The Weight AI Can&#39;t Carry</h2>
-      <p>Why data can inform a decision, but only people can own what happens next. On prediction versus judgment, and who answers for the outcome.</p>
+      <p>Why data can inform a decision, but only people can own what happens next. On prediction, judgment, and who answers for the outcome.</p>
     </div>
     <a class="btn btn-primary" href="/essays/the-weight-ai-cant-carry">Read Part III <span class="arrow">&rarr;</span></a>
   </aside>
+
+  <!-- Series navigation (all five parts) -->
+  <nav class="series-nav" aria-label="Critical Thinking and AI series">
+    <div class="sn-eyebrow">The full series</div>
+    <h2>Critical Thinking &amp; AI, in five parts</h2>
+    <ol>
+      <li><a href="/essays/some-questions-need-answers-from-within"><span class="sn-num">Part I</span><span class="sn-title">Some Questions Need Answers From Within</span></a></li>
+      <li><span class="sn-here" aria-current="page"><span class="sn-num">Part II</span><span class="sn-title">Thinking Beyond the Prompt</span><span class="sn-tag">You are here</span></span></li>
+      <li><a href="/essays/the-weight-ai-cant-carry"><span class="sn-num">Part III</span><span class="sn-title">The Weight AI Can&#39;t Carry</span></a></li>
+      <li><a href="/essays/letting-go-without-losing-control"><span class="sn-num">Part IV</span><span class="sn-title">Letting Go Without Losing Control</span></a></li>
+      <li><a href="/essays/the-future-belongs-to-better-question-askers"><span class="sn-num">Part V</span><span class="sn-title">The Future Belongs to Better Question Askers</span></a></li>
+    </ol>
+  </nav>
 
   <!-- Gated PDF download -->
   <section class="download-card" id="download">
