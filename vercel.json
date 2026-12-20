@@ -63,6 +63,15 @@
           "value": "noindex, follow"
         }
       ]
+    },
+    {
+      "source": "/offers/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
     }
   ]
 }
