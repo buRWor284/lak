@@ -1,0 +1,353 @@
+{
+  "_readme": "Edit this file, then run: python3 scripts/build_seo_industries.py . Topic status: coming-soon, in-progress or published. A published topic needs scripts/sai-content/<industry>/<topic-slug>.html (the article body) plus date and intro, and optionally infographic and references. research items: title, url, summary.",
+  "industries": [
+    {
+      "slug": "fintech",
+      "num": "01",
+      "name": "Fintech & Financial Services",
+      "title": "SEO for Fintech & Financial Services",
+      "tagline": "How financial businesses build search visibility, credibility and customer trust.",
+      "topics": [
+        {
+          "title": "Why Fintech SEO Is Different",
+          "status": "coming-soon"
+        },
+        {
+          "title": "E-E-A-T and Trust in Financial Content",
+          "status": "coming-soon"
+        },
+        {
+          "title": "SEO for Banking and Payment Services",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Keyword Research for Financial Products",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Building Topical Authority in Fintech",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Fintech Website Architecture",
+          "status": "coming-soon"
+        },
+        {
+          "title": "SEO for Financial Comparison Pages",
+          "status": "coming-soon"
+        },
+        {
+          "title": "AEO and GEO for Financial Brands",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Measuring Fintech SEO Performance",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "marketplaces",
+      "num": "02",
+      "name": "Marketplaces",
+      "title": "SEO for Marketplaces",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Why Marketplace SEO Is Different",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Product and Category Page Optimization",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Vendor-Generated Content",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Faceted Navigation and Crawl Management",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Duplicate Content in Marketplaces",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Internal Linking at Scale",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Product and Merchant Structured Data",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Marketplace Indexation Strategy",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Measuring Marketplace SEO Performance",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "healthcare",
+      "num": "03",
+      "name": "Hospitals & Healthcare",
+      "title": "SEO for Hospitals & Healthcare",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Why Healthcare SEO Is Different",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Medical Content and E-E-A-T",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Local SEO for Hospitals",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Doctor and Specialist Pages",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Patient Search Intent",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Healthcare Website Architecture",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Reviews and Reputation Management",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Healthcare Structured Data",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Measuring Healthcare SEO Performance",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "ecommerce",
+      "num": "04",
+      "name": "E-commerce",
+      "title": "SEO for E-commerce",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Why E-commerce SEO Is Different",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Product Page Optimization",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Category Page Architecture",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Product Descriptions and Search Intent",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Product Reviews and Structured Data",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Shopping Search Visibility",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Faceted Navigation",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Conversion-Focused SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Measuring E-commerce SEO Performance",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "saas",
+      "num": "05",
+      "name": "SaaS",
+      "title": "SEO for SaaS",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Why SaaS SEO Is Different",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Feature and Solution Pages",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Comparison and Alternative Pages",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Integration Page SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Product-Led Content",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Free Tools and SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "SaaS Topical Authority",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Trial and Demo Conversion",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Measuring SaaS SEO Performance",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "professional-services",
+      "num": "06",
+      "name": "Professional Services",
+      "title": "SEO for Professional Services",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Service Page Architecture",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Local SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Expertise and Authority",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Case Study SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Lead Generation",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Reputation Management",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Content Strategy",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Measuring Lead Quality",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "education",
+      "num": "07",
+      "name": "Education & EdTech",
+      "title": "SEO for Education & EdTech",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Course and Programme SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Educational Search Intent",
+          "status": "coming-soon"
+        },
+        {
+          "title": "University and Institution SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Educational Resources",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Local and International Student Discovery",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Course Structured Data",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Enquiry Generation",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    },
+    {
+      "slug": "hospitality",
+      "num": "08",
+      "name": "Hospitality & Travel",
+      "title": "SEO for Hospitality & Travel",
+      "tagline": "",
+      "topics": [
+        {
+          "title": "Hotel and Accommodation SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Local and Destination SEO",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Seasonal Search Demand",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Reviews and Reputation",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Booking-Intent Keywords",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Image and Video Search",
+          "status": "coming-soon"
+        },
+        {
+          "title": "Booking Conversion Optimization",
+          "status": "coming-soon"
+        }
+      ],
+      "research": []
+    }
+  ]
+}
