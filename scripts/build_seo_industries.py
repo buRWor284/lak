@@ -20,6 +20,9 @@ import re
 import sys
 from datetime import date
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from update_nav import apply as apply_nav  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.lubnaalikhan.com"
 BASE = "/seo-across-industries"
@@ -213,8 +216,7 @@ FOOT = """<div data-cs-previews></div>
   <div class="footer-inner">
     <p class="footer-copy">&copy; 2026 Lubna Ali Khan</p>
     <div class="footer-links">
-      <a href="/">Home</a><a href="/#about">About</a><a href="/#services">Services</a>
-      <a href="/#work">Work</a><a href="/infographics">Insights</a><a href="/essays">Essays</a><a href="/seo-across-industries">SEO Across Industries</a><a href="/tools">Tools</a><a href="/#contact">Contact</a>
+      <a href="/">Home</a><a href="/case-studies">Work</a><a href="/essays">Essays</a><a href="/infographics">Infographics</a><a href="/seo-across-industries">SEO Across Industries</a><a href="/tools">Tools</a><a href="/about">About</a><a href="/#contact">Contact</a>
     </div>
   </div>
 </footer>
@@ -282,6 +284,7 @@ def page(title, desc, path, robots, jsonld, body):
 </main>
 
 {FOOT}"""
+    out = apply_nav(out, path.lstrip("/") + "/index.html")
     check_dashes(out, path)
     return out
 

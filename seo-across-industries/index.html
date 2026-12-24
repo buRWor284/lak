@@ -178,6 +178,7 @@ h2.sec{font-family:var(--font-heading);font-weight:400;font-size:clamp(1.8rem,4v
 @media (max-width:520px){.topics .row{grid-template-columns:2.4rem minmax(0,1fr);}.topics .row .chip{grid-column:2;justify-self:start;}}
 </style>
 <style>@media (min-width:721px) and (max-width:1060px){.nav-links{gap:1rem!important}.nav-links a,.nav-dd-toggle{font-size:0.68rem!important;letter-spacing:0.05em!important}.nav-logo{font-size:1.05rem!important}}.nav-dd-right .nav-dd-menu{left:auto;right:0;}</style>
+<style id="nav-cta">.nav-links .nav-cta a{display:inline-block;border:1px solid var(--heading,#4A5F7A);color:var(--heading,#4A5F7A);padding:0.55rem 1rem;font-weight:600;transition:background 0.2s,color 0.2s;}.nav-links .nav-cta a:hover{background:var(--heading,#4A5F7A);color:#fff;}.nav-links{align-items:center;}@media (max-width:720px){.nav-links{align-items:stretch;}.nav-links .nav-cta{border-bottom:none;padding:0.9rem 0 0.4rem;}.nav-links .nav-cta a{display:block;text-align:center;padding:0.85rem 1rem;}}</style>
 </head>
 <body>
 
@@ -189,13 +190,11 @@ h2.sec{font-family:var(--font-heading);font-weight:400;font-size:clamp(1.8rem,4v
     </button>
     <ul class="nav-links" id="navLinks">
       <li><a href="/" class="nav-close-link">Home</a></li>
-      <li><a href="/#about" class="nav-close-link">About</a></li>
-      <li><a href="/#services" class="nav-close-link">Services</a></li>
-      <li><a href="/#work" class="nav-close-link">Work</a></li>
-      <li><a href="/case-studies" class="nav-close-link">Case Studies</a></li>
-      <li class="nav-dd"><button type="button" class="nav-dd-toggle nav-dd-active" aria-current="true" aria-haspopup="true" aria-expanded="false">Insights<span class="nav-dd-caret" aria-hidden="true">&#9662;</span></button><ul class="nav-dd-menu"><li><a href="/infographics" class="nav-close-link">Infographics</a></li><li><a href="/essays" class="nav-close-link">Essays</a></li><li><a href="/seo-across-industries" class="nav-close-link">SEO Across Industries</a></li></ul></li>
+      <li><a href="/case-studies" class="nav-close-link">Work</a></li>
+      <li class="nav-dd"><button type="button" class="nav-dd-toggle nav-dd-active" aria-current="true" aria-haspopup="true" aria-expanded="false">Insights<span class="nav-dd-caret" aria-hidden="true">&#9662;</span></button><ul class="nav-dd-menu"><li><a href="/essays" class="nav-close-link">Essays</a></li><li><a href="/infographics" class="nav-close-link">Infographics</a></li><li><a href="/seo-across-industries" class="nav-close-link">SEO Across Industries</a></li></ul></li>
       <li class="nav-dd nav-dd-right"><button type="button" class="nav-dd-toggle" aria-haspopup="true" aria-expanded="false">Tools<span class="nav-dd-caret" aria-hidden="true">&#9662;</span></button><ul class="nav-dd-menu"><li><a href="/tools/verityflow" class="nav-close-link">VerityFlow</a></li><li><a href="/schema-health-checker" class="nav-close-link">Schema Health Checker</a></li><li><a href="/schema-markup-generator" class="nav-close-link">Schema Markup Generator</a></li><li><a href="/tools" class="nav-close-link">All tools</a></li></ul></li>
-      <li><a href="/#contact" class="nav-close-link">Contact</a></li>
+      <li><a href="/about" class="nav-close-link">About</a></li>
+      <li class="nav-cta"><a href="/#contact" class="nav-close-link">Request an audit</a></li>
     </ul>
   </div>
 </nav>
@@ -277,8 +276,7 @@ h2.sec{font-family:var(--font-heading);font-weight:400;font-size:clamp(1.8rem,4v
   <div class="footer-inner">
     <p class="footer-copy">&copy; 2026 Lubna Ali Khan</p>
     <div class="footer-links">
-      <a href="/">Home</a><a href="/#about">About</a><a href="/#services">Services</a>
-      <a href="/#work">Work</a><a href="/infographics">Insights</a><a href="/essays">Essays</a><a href="/seo-across-industries">SEO Across Industries</a><a href="/tools">Tools</a><a href="/#contact">Contact</a>
+      <a href="/">Home</a><a href="/case-studies">Work</a><a href="/essays">Essays</a><a href="/infographics">Infographics</a><a href="/seo-across-industries">SEO Across Industries</a><a href="/tools">Tools</a><a href="/about">About</a><a href="/#contact">Contact</a>
     </div>
   </div>
 </footer>
