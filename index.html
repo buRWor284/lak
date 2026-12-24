@@ -86,14 +86,12 @@ h2.big em,h1 em{font-style:italic;font-weight:300;}
 .more:hover{text-decoration:underline;text-underline-offset:4px;}
 
 /* 1 hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr);padding:clamp(3.5rem,9vw,7rem) 0 clamp(3.5rem,8vw,6rem);}
-.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);font-weight:300;line-height:1.02;margin:1.1rem 0 1.4rem;}
+.hero{padding:clamp(3.5rem,8vw,6rem) 0 clamp(3.5rem,8vw,6rem);}
+.hero-top{display:grid;grid-template-columns:minmax(0,auto) auto;justify-content:start;gap:clamp(1rem,4vw,3.5rem);align-items:center;margin:1.1rem 0 1.4rem;}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);font-weight:300;line-height:1.02;max-width:14ch;}
+.hero-photo{display:block;width:clamp(150px,19vw,230px);height:auto;aspect-ratio:240/400;object-fit:cover;object-position:center 30%;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 46%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 46%,#000 62%,transparent 100%);}
 .hero .sub{font-size:clamp(1.02rem,1.6vw,1.15rem);color:var(--secondary);max-width:54ch;margin-bottom:2.2rem;}
 .hero .actions{display:flex;gap:0.9rem;flex-wrap:wrap;}
-.hero .byline{display:flex;align-items:center;gap:1.1rem;margin-top:2.4rem;}
-.hero .byline img{display:block;width:72px;height:auto;aspect-ratio:9/14;object-fit:cover;object-position:center top;border:1px solid var(--border);padding:4px;background:var(--surface);flex:none;}
-.hero .byline strong{display:block;font-family:var(--font-heading);font-weight:500;font-size:1.25rem;line-height:1.2;color:var(--heading);margin-bottom:0.3rem;}
-.hero .byline span{display:block;font-size:0.8rem;letter-spacing:0.04em;line-height:1.6;color:var(--quote);}
 
 /* 2 intro */
 .intro{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);}
@@ -158,7 +156,7 @@ footer{padding:2.5rem 0;border-top:1px solid var(--border);}
 .about img{max-width:140px;}
 .dims,.grid3{grid-template-columns:minmax(0,1fr);}
 }
-@media (max-width:560px){.svc{grid-template-columns:minmax(0,1fr);}.row{grid-template-columns:minmax(0,1fr);gap:0.2rem;}}
+@media (max-width:560px){.hero-top{gap:0.9rem;}.hero-photo{width:clamp(92px,27vw,130px);}.hero h1{font-size:clamp(2.1rem,9vw,2.8rem);}.svc{grid-template-columns:minmax(0,1fr);}.row{grid-template-columns:minmax(0,1fr);gap:0.2rem;}}
 @media (max-width:720px){
 .nav-toggle{display:flex;}
 .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;padding:0.25rem var(--gutter) 1rem;gap:0;z-index:99;}
@@ -199,18 +197,15 @@ footer{padding:2.5rem 0;border-top:1px solid var(--border);}
 <!-- 1. Hero -->
 <div class="container">
   <section class="hero">
-    <div>
-      <p class="label">SEO &amp; AI Search Consultant</p>
+    <p class="label">SEO &amp; AI Search Consultant</p>
+    <div class="hero-top">
       <h1>Getting brands found on Google <em>and ChatGPT.</em></h1>
-      <p class="sub">I work at the intersection of content, search, research and technology, turning complex digital challenges into clear insights and practical solutions.</p>
-      <div class="actions">
-        <a href="#contact" class="btn btn-solid">Request an audit</a>
-        <a href="/case-studies" class="btn btn-line">View my work</a>
-      </div>
-      <div class="byline">
-        <img src="/lubna-portrait.jpg" alt="Portrait of Lubna Ali Khan" width="480" height="853" />
-        <p><strong>Lubna Ali Khan</strong><span>SEO &middot; AEO &middot; GEO</span><span>Pakistan &middot; Remote worldwide</span></p>
-      </div>
+      <img class="hero-photo" src="/lubna-headshot.jpg" alt="Portrait of Lubna Ali Khan" width="240" height="533" />
+    </div>
+    <p class="sub">I work at the intersection of content, search, research and technology, turning complex digital challenges into clear insights and practical solutions.</p>
+    <div class="actions">
+      <a href="#contact" class="btn btn-solid">Request an audit</a>
+      <a href="/case-studies" class="btn btn-line">View my work</a>
     </div>
   </section>
 </div>
